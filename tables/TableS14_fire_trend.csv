@@ -1,0 +1,4 @@
+﻿altitude_stratum,years,mean_annual_burned_pct,trend_pp_per_decade,trend_p
+"High-altitude ≥ 1,500 m",1985–2024,2.1871,0.1128,0.3932
+"Lowland < 1,000 m",1985–2024,0.5256,0.0251,0.5393
+"Transitional mid-elevation 1,000–1,500 m",1985–2024,2.8293,-0.0516,0.7546

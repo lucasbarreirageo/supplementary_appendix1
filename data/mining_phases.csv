@@ -1,0 +1,982 @@
+﻿unit,phase,threat_class,km2,biome
+M1405,APTO PARA DISPONIBILIDADE,not a threat (no active holder),116.4277835,Amazon
+M2467,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.8164295,Pantanal
+M2562,APTO PARA DISPONIBILIDADE,not a threat (no active holder),109.069864,Cerrado
+M5294,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.4491795,Atlantic Forest
+M5329,APTO PARA DISPONIBILIDADE,not a threat (no active holder),49.2553435,Atlantic Forest
+M5416,APTO PARA DISPONIBILIDADE,not a threat (no active holder),3.2653895,Atlantic Forest
+M6356,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0505,Cerrado
+M6383,APTO PARA DISPONIBILIDADE,not a threat (no active holder),13.7682755,Atlantic Forest
+M6462,APTO PARA DISPONIBILIDADE,not a threat (no active holder),72.36285,Atlantic Forest
+M6527,APTO PARA DISPONIBILIDADE,not a threat (no active holder),13.0087075,Atlantic Forest
+M6549,APTO PARA DISPONIBILIDADE,not a threat (no active holder),10.1391135,Cerrado
+M6650,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.042493,Atlantic Forest
+M6704,APTO PARA DISPONIBILIDADE,not a threat (no active holder),91.3535985,Atlantic Forest
+M7051,APTO PARA DISPONIBILIDADE,not a threat (no active holder),18.279131,Cerrado
+M7118,APTO PARA DISPONIBILIDADE,not a threat (no active holder),153.979881,Cerrado
+M7314,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.3701295,Atlantic Forest
+M7405,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.70985,Atlantic Forest
+M7409,APTO PARA DISPONIBILIDADE,not a threat (no active holder),5.397212,Atlantic Forest
+M7518,APTO PARA DISPONIBILIDADE,not a threat (no active holder),197.8914955,Caatinga
+M7541,APTO PARA DISPONIBILIDADE,not a threat (no active holder),74.860374,Cerrado
+M7554,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.074902,Caatinga
+M7610,APTO PARA DISPONIBILIDADE,not a threat (no active holder),4.0226755,Caatinga
+M7645,APTO PARA DISPONIBILIDADE,not a threat (no active holder),54.0652,Caatinga
+M7656,APTO PARA DISPONIBILIDADE,not a threat (no active holder),23.343993,Atlantic Forest
+M7715,APTO PARA DISPONIBILIDADE,not a threat (no active holder),13.596097,Atlantic Forest
+M7751,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.174121,Caatinga
+M7797,APTO PARA DISPONIBILIDADE,not a threat (no active holder),7.013838,Atlantic Forest
+M7811,APTO PARA DISPONIBILIDADE,not a threat (no active holder),19.552972,Caatinga
+M7832,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.734095,Atlantic Forest
+M7849,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.044162,Atlantic Forest
+M7873,APTO PARA DISPONIBILIDADE,not a threat (no active holder),4.651393,Caatinga
+M7889,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0365575,Atlantic Forest
+M7906,APTO PARA DISPONIBILIDADE,not a threat (no active holder),149.007401,Atlantic Forest
+M7952,APTO PARA DISPONIBILIDADE,not a threat (no active holder),7.9216655,Atlantic Forest
+M8002,APTO PARA DISPONIBILIDADE,not a threat (no active holder),77.0156325,Atlantic Forest
+M8014,APTO PARA DISPONIBILIDADE,not a threat (no active holder),65.8059585,Atlantic Forest
+M8052,APTO PARA DISPONIBILIDADE,not a threat (no active holder),15.145736,Caatinga
+M8088,APTO PARA DISPONIBILIDADE,not a threat (no active holder),2.2823485,Caatinga
+M8181,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.293705,Atlantic Forest
+M8342,APTO PARA DISPONIBILIDADE,not a threat (no active holder),32.052266,Caatinga
+M8354,APTO PARA DISPONIBILIDADE,not a threat (no active holder),24.390861,Atlantic Forest
+M8568,APTO PARA DISPONIBILIDADE,not a threat (no active holder),5.2745455,Atlantic Forest
+M8695,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.394777,Atlantic Forest
+M8932,APTO PARA DISPONIBILIDADE,not a threat (no active holder),12.214019,Caatinga
+M8959,APTO PARA DISPONIBILIDADE,not a threat (no active holder),258.7090595,Caatinga
+M8978,APTO PARA DISPONIBILIDADE,not a threat (no active holder),28.076266,Caatinga
+M9059,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0013655,Caatinga
+M9061,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.1458405,Atlantic Forest
+M14505,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.7367625,Amazon
+M15169,APTO PARA DISPONIBILIDADE,not a threat (no active holder),30.275176,Amazon
+M15369,APTO PARA DISPONIBILIDADE,not a threat (no active holder),12.374255,Amazon
+M26106,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.948506,Atlantic Forest
+M26197,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.006946,Cerrado
+M28884,APTO PARA DISPONIBILIDADE,not a threat (no active holder),2.1133435,Atlantic Forest
+M29059,APTO PARA DISPONIBILIDADE,not a threat (no active holder),8.9288345,Atlantic Forest
+M29071,APTO PARA DISPONIBILIDADE,not a threat (no active holder),19.261197,Atlantic Forest
+M29156,APTO PARA DISPONIBILIDADE,not a threat (no active holder),4.175425,Atlantic Forest
+M29239,APTO PARA DISPONIBILIDADE,not a threat (no active holder),6.211153,Caatinga
+M29395,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0501675,Atlantic Forest
+M29420,APTO PARA DISPONIBILIDADE,not a threat (no active holder),2.791555,Atlantic Forest
+M29424,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0236885,Atlantic Forest
+M29455,APTO PARA DISPONIBILIDADE,not a threat (no active holder),4.0875775,Atlantic Forest
+M29477,APTO PARA DISPONIBILIDADE,not a threat (no active holder),2.9654755,Atlantic Forest
+M29487,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.555139,Atlantic Forest
+M29875,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.4519255,Atlantic Forest
+M29944,APTO PARA DISPONIBILIDADE,not a threat (no active holder),3.59247,Caatinga
+M29950,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.006111,Atlantic Forest
+M30092,APTO PARA DISPONIBILIDADE,not a threat (no active holder),159.6900725,Caatinga
+M30096,APTO PARA DISPONIBILIDADE,not a threat (no active holder),4.0173205,Caatinga
+M30201,APTO PARA DISPONIBILIDADE,not a threat (no active holder),26.0025125,Atlantic Forest
+M30203,APTO PARA DISPONIBILIDADE,not a threat (no active holder),20.5879345,Caatinga
+M30234,APTO PARA DISPONIBILIDADE,not a threat (no active holder),32.7479875,Atlantic Forest
+M30277,APTO PARA DISPONIBILIDADE,not a threat (no active holder),40.042507,Caatinga
+M30428,APTO PARA DISPONIBILIDADE,not a threat (no active holder),16.338064,Atlantic Forest
+M30446,APTO PARA DISPONIBILIDADE,not a threat (no active holder),8.970161,Caatinga
+M30475,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.2687075,Caatinga
+M30494,APTO PARA DISPONIBILIDADE,not a threat (no active holder),3.6341195,Caatinga
+M30505,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.932072,Caatinga
+M30542,APTO PARA DISPONIBILIDADE,not a threat (no active holder),8.860914,Caatinga
+M30567,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.408,Caatinga
+M30588,APTO PARA DISPONIBILIDADE,not a threat (no active holder),9.821305,Caatinga
+M30646,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.083076,Caatinga
+M30745,APTO PARA DISPONIBILIDADE,not a threat (no active holder),35.406353,Caatinga
+M30795,APTO PARA DISPONIBILIDADE,not a threat (no active holder),45.9216465,Caatinga
+M30948,APTO PARA DISPONIBILIDADE,not a threat (no active holder),0.0894535,Caatinga
+M31148,APTO PARA DISPONIBILIDADE,not a threat (no active holder),1.0492435,Caatinga
+M31606,APTO PARA DISPONIBILIDADE,not a threat (no active holder),27.281702,Caatinga
+M1,AUTORIZACAO DE PESQUISA,Mineral exploration,95.726926,Amazon
+M380,AUTORIZACAO DE PESQUISA,Mineral exploration,28.117437,Amazon
+M1397,AUTORIZACAO DE PESQUISA,Mineral exploration,17.929665,Amazon
+M1405,AUTORIZACAO DE PESQUISA,Mineral exploration,231.223212,Amazon
+M2455,AUTORIZACAO DE PESQUISA,Mineral exploration,2.0757425,Pantanal
+M2467,AUTORIZACAO DE PESQUISA,Mineral exploration,140.342932,Pantanal
+M2562,AUTORIZACAO DE PESQUISA,Mineral exploration,1273.512558,Cerrado
+M5294,AUTORIZACAO DE PESQUISA,Mineral exploration,307.654754,Atlantic Forest
+M5329,AUTORIZACAO DE PESQUISA,Mineral exploration,1500.5651105,Atlantic Forest
+M5337,AUTORIZACAO DE PESQUISA,Mineral exploration,31.2731985,Atlantic Forest
+M5416,AUTORIZACAO DE PESQUISA,Mineral exploration,52.546306,Atlantic Forest
+M5429,AUTORIZACAO DE PESQUISA,Mineral exploration,6.5283325,Atlantic Forest
+M5459,AUTORIZACAO DE PESQUISA,Mineral exploration,10.576564,Atlantic Forest
+M6132,AUTORIZACAO DE PESQUISA,Mineral exploration,717.8280245,Cerrado
+M6327,AUTORIZACAO DE PESQUISA,Mineral exploration,27.1073595,Atlantic Forest
+M6356,AUTORIZACAO DE PESQUISA,Mineral exploration,70.044982,Cerrado
+M6383,AUTORIZACAO DE PESQUISA,Mineral exploration,201.1679705,Atlantic Forest
+M6462,AUTORIZACAO DE PESQUISA,Mineral exploration,2487.546201,Atlantic Forest
+M6477,AUTORIZACAO DE PESQUISA,Mineral exploration,5.970999,Atlantic Forest
+M6483,AUTORIZACAO DE PESQUISA,Mineral exploration,2.824622,Atlantic Forest
+M6502,AUTORIZACAO DE PESQUISA,Mineral exploration,3.314743,Cerrado
+M6527,AUTORIZACAO DE PESQUISA,Mineral exploration,12.964293,Atlantic Forest
+M6549,AUTORIZACAO DE PESQUISA,Mineral exploration,261.386064,Cerrado
+M6554,AUTORIZACAO DE PESQUISA,Mineral exploration,5.4160275,Atlantic Forest
+M6562,AUTORIZACAO DE PESQUISA,Mineral exploration,1.6205265,Cerrado
+M6650,AUTORIZACAO DE PESQUISA,Mineral exploration,128.5489205,Atlantic Forest
+M6671,AUTORIZACAO DE PESQUISA,Mineral exploration,10.885574,Atlantic Forest
+M6704,AUTORIZACAO DE PESQUISA,Mineral exploration,969.149987,Atlantic Forest
+M7028,AUTORIZACAO DE PESQUISA,Mineral exploration,1.4504055,Cerrado
+M7034,AUTORIZACAO DE PESQUISA,Mineral exploration,29.372503,Cerrado
+M7051,AUTORIZACAO DE PESQUISA,Mineral exploration,797.859577,Cerrado
+M7118,AUTORIZACAO DE PESQUISA,Mineral exploration,7338.7114895,Cerrado
+M7134,AUTORIZACAO DE PESQUISA,Mineral exploration,41.7506895,Cerrado
+M7314,AUTORIZACAO DE PESQUISA,Mineral exploration,53.557385,Atlantic Forest
+M7405,AUTORIZACAO DE PESQUISA,Mineral exploration,26.8044615,Atlantic Forest
+M7409,AUTORIZACAO DE PESQUISA,Mineral exploration,202.916333,Atlantic Forest
+M7468,AUTORIZACAO DE PESQUISA,Mineral exploration,686.711312,Cerrado
+M7475,AUTORIZACAO DE PESQUISA,Mineral exploration,160.963375,Caatinga
+M7491,AUTORIZACAO DE PESQUISA,Mineral exploration,19.1056915,Atlantic Forest
+M7494,AUTORIZACAO DE PESQUISA,Mineral exploration,0.1789905,Cerrado
+M7512,AUTORIZACAO DE PESQUISA,Mineral exploration,72.5188215,Cerrado
+M7518,AUTORIZACAO DE PESQUISA,Mineral exploration,3481.213731,Caatinga
+M7541,AUTORIZACAO DE PESQUISA,Mineral exploration,1497.004104,Cerrado
+M7554,AUTORIZACAO DE PESQUISA,Mineral exploration,573.63741,Caatinga
+M7610,AUTORIZACAO DE PESQUISA,Mineral exploration,151.593805,Caatinga
+M7645,AUTORIZACAO DE PESQUISA,Mineral exploration,2783.3189755,Caatinga
+M7656,AUTORIZACAO DE PESQUISA,Mineral exploration,1069.7490995,Atlantic Forest
+M7690,AUTORIZACAO DE PESQUISA,Mineral exploration,146.1398165,Atlantic Forest
+M7715,AUTORIZACAO DE PESQUISA,Mineral exploration,688.365661,Atlantic Forest
+M7751,AUTORIZACAO DE PESQUISA,Mineral exploration,0.618285,Caatinga
+M7797,AUTORIZACAO DE PESQUISA,Mineral exploration,1076.5260245,Atlantic Forest
+M7811,AUTORIZACAO DE PESQUISA,Mineral exploration,342.957505,Caatinga
+M7816,AUTORIZACAO DE PESQUISA,Mineral exploration,31.6551685,Atlantic Forest
+M7832,AUTORIZACAO DE PESQUISA,Mineral exploration,254.043131,Atlantic Forest
+M7846,AUTORIZACAO DE PESQUISA,Mineral exploration,33.0274005,Atlantic Forest
+M7849,AUTORIZACAO DE PESQUISA,Mineral exploration,181.3129455,Atlantic Forest
+M7873,AUTORIZACAO DE PESQUISA,Mineral exploration,1048.661468,Caatinga
+M7889,AUTORIZACAO DE PESQUISA,Mineral exploration,159.556809,Atlantic Forest
+M7906,AUTORIZACAO DE PESQUISA,Mineral exploration,3050.8737755,Atlantic Forest
+M7939,AUTORIZACAO DE PESQUISA,Mineral exploration,196.8324425,Atlantic Forest
+M7952,AUTORIZACAO DE PESQUISA,Mineral exploration,714.03961,Atlantic Forest
+M7990,AUTORIZACAO DE PESQUISA,Mineral exploration,44.9576025,Atlantic Forest
+M8002,AUTORIZACAO DE PESQUISA,Mineral exploration,1739.9456025,Atlantic Forest
+M8003,AUTORIZACAO DE PESQUISA,Mineral exploration,61.788976,Caatinga
+M8014,AUTORIZACAO DE PESQUISA,Mineral exploration,4905.889609,Atlantic Forest
+M8052,AUTORIZACAO DE PESQUISA,Mineral exploration,52.9037615,Caatinga
+M8067,AUTORIZACAO DE PESQUISA,Mineral exploration,60.4569345,Caatinga
+M8088,AUTORIZACAO DE PESQUISA,Mineral exploration,122.623115,Caatinga
+M8181,AUTORIZACAO DE PESQUISA,Mineral exploration,34.7453615,Atlantic Forest
+M8217,AUTORIZACAO DE PESQUISA,Mineral exploration,32.620535,Atlantic Forest
+M8342,AUTORIZACAO DE PESQUISA,Mineral exploration,1433.5237405,Caatinga
+M8354,AUTORIZACAO DE PESQUISA,Mineral exploration,1998.6072505,Atlantic Forest
+M8568,AUTORIZACAO DE PESQUISA,Mineral exploration,126.989653,Atlantic Forest
+M8594,AUTORIZACAO DE PESQUISA,Mineral exploration,21.516783,Caatinga
+M8695,AUTORIZACAO DE PESQUISA,Mineral exploration,14.142972,Atlantic Forest
+M8822,AUTORIZACAO DE PESQUISA,Mineral exploration,43.501483,Caatinga
+M8840,AUTORIZACAO DE PESQUISA,Mineral exploration,6.675875,Caatinga
+M8844,AUTORIZACAO DE PESQUISA,Mineral exploration,6.590789,Caatinga
+M8851,AUTORIZACAO DE PESQUISA,Mineral exploration,4.1845115,Caatinga
+M8932,AUTORIZACAO DE PESQUISA,Mineral exploration,296.8641005,Caatinga
+M8936,AUTORIZACAO DE PESQUISA,Mineral exploration,68.0346495,Caatinga
+M8959,AUTORIZACAO DE PESQUISA,Mineral exploration,1150.3246915,Caatinga
+M8978,AUTORIZACAO DE PESQUISA,Mineral exploration,93.7175945,Caatinga
+M9059,AUTORIZACAO DE PESQUISA,Mineral exploration,401.0955175,Caatinga
+M9061,AUTORIZACAO DE PESQUISA,Mineral exploration,2.827637,Atlantic Forest
+M13981,AUTORIZACAO DE PESQUISA,Mineral exploration,30.0111115,Amazon
+M14505,AUTORIZACAO DE PESQUISA,Mineral exploration,168.25913,Amazon
+M14616,AUTORIZACAO DE PESQUISA,Mineral exploration,6.8009135,Amazon
+M14747,AUTORIZACAO DE PESQUISA,Mineral exploration,0.2298405,Amazon
+M15369,AUTORIZACAO DE PESQUISA,Mineral exploration,0.31349,Amazon
+M15594,AUTORIZACAO DE PESQUISA,Mineral exploration,169.938367,Amazon
+M23507,AUTORIZACAO DE PESQUISA,Mineral exploration,184.273691,Amazon
+M25134,AUTORIZACAO DE PESQUISA,Mineral exploration,0.892569,Atlantic Forest
+M25145,AUTORIZACAO DE PESQUISA,Mineral exploration,6.104638,Atlantic Forest
+M25178,AUTORIZACAO DE PESQUISA,Mineral exploration,4.365021,Atlantic Forest
+M25685,AUTORIZACAO DE PESQUISA,Mineral exploration,1.6654005,Atlantic Forest
+M25732,AUTORIZACAO DE PESQUISA,Mineral exploration,64.922131,Cerrado
+M26106,AUTORIZACAO DE PESQUISA,Mineral exploration,275.3709625,Atlantic Forest
+M26197,AUTORIZACAO DE PESQUISA,Mineral exploration,65.5730745,Cerrado
+M26348,AUTORIZACAO DE PESQUISA,Mineral exploration,30.910587,Atlantic Forest
+M26529,AUTORIZACAO DE PESQUISA,Mineral exploration,9.1081315,Atlantic Forest
+M26984,AUTORIZACAO DE PESQUISA,Mineral exploration,141.4142635,Atlantic Forest
+M27485,AUTORIZACAO DE PESQUISA,Mineral exploration,191.557041,Atlantic Forest
+M28093,AUTORIZACAO DE PESQUISA,Mineral exploration,0.06282,Cerrado
+M28120,AUTORIZACAO DE PESQUISA,Mineral exploration,0.2680145,Cerrado
+M28394,AUTORIZACAO DE PESQUISA,Mineral exploration,0.768043,Cerrado
+M28401,AUTORIZACAO DE PESQUISA,Mineral exploration,44.3257815,Caatinga
+M28413,AUTORIZACAO DE PESQUISA,Mineral exploration,0.7650035,Cerrado
+M28415,AUTORIZACAO DE PESQUISA,Mineral exploration,4.424096,Cerrado
+M28471,AUTORIZACAO DE PESQUISA,Mineral exploration,1.22278,Cerrado
+M28884,AUTORIZACAO DE PESQUISA,Mineral exploration,130.1323445,Atlantic Forest
+M29052,AUTORIZACAO DE PESQUISA,Mineral exploration,109.11077,Caatinga
+M29059,AUTORIZACAO DE PESQUISA,Mineral exploration,98.131265,Atlantic Forest
+M29071,AUTORIZACAO DE PESQUISA,Mineral exploration,52.6234745,Atlantic Forest
+M29077,AUTORIZACAO DE PESQUISA,Mineral exploration,20.112669,Atlantic Forest
+M29156,AUTORIZACAO DE PESQUISA,Mineral exploration,425.246934,Atlantic Forest
+M29159,AUTORIZACAO DE PESQUISA,Mineral exploration,2.2924405,Atlantic Forest
+M29199,AUTORIZACAO DE PESQUISA,Mineral exploration,28.6817235,Atlantic Forest
+M29239,AUTORIZACAO DE PESQUISA,Mineral exploration,361.536163,Caatinga
+M29297,AUTORIZACAO DE PESQUISA,Mineral exploration,62.581273,Atlantic Forest
+M29339,AUTORIZACAO DE PESQUISA,Mineral exploration,1.4905515,Atlantic Forest
+M29392,AUTORIZACAO DE PESQUISA,Mineral exploration,4.7026145,Atlantic Forest
+M29395,AUTORIZACAO DE PESQUISA,Mineral exploration,6.77383,Atlantic Forest
+M29415,AUTORIZACAO DE PESQUISA,Mineral exploration,59.148481,Caatinga
+M29417,AUTORIZACAO DE PESQUISA,Mineral exploration,4.045746,Atlantic Forest
+M29420,AUTORIZACAO DE PESQUISA,Mineral exploration,6.9391715,Atlantic Forest
+M29424,AUTORIZACAO DE PESQUISA,Mineral exploration,3.435201,Atlantic Forest
+M29455,AUTORIZACAO DE PESQUISA,Mineral exploration,313.356959,Atlantic Forest
+M29467,AUTORIZACAO DE PESQUISA,Mineral exploration,5.1744515,Atlantic Forest
+M29477,AUTORIZACAO DE PESQUISA,Mineral exploration,36.1316695,Atlantic Forest
+M29487,AUTORIZACAO DE PESQUISA,Mineral exploration,18.568407,Atlantic Forest
+M29875,AUTORIZACAO DE PESQUISA,Mineral exploration,213.5044405,Atlantic Forest
+M29917,AUTORIZACAO DE PESQUISA,Mineral exploration,151.1676415,Atlantic Forest
+M29944,AUTORIZACAO DE PESQUISA,Mineral exploration,158.8153025,Caatinga
+M29950,AUTORIZACAO DE PESQUISA,Mineral exploration,35.135105,Atlantic Forest
+M30091,AUTORIZACAO DE PESQUISA,Mineral exploration,11.778372,Caatinga
+M30092,AUTORIZACAO DE PESQUISA,Mineral exploration,61.9610065,Caatinga
+M30096,AUTORIZACAO DE PESQUISA,Mineral exploration,4.3057535,Caatinga
+M30136,AUTORIZACAO DE PESQUISA,Mineral exploration,1.026689,Caatinga
+M30201,AUTORIZACAO DE PESQUISA,Mineral exploration,273.9593185,Atlantic Forest
+M30203,AUTORIZACAO DE PESQUISA,Mineral exploration,533.986057,Caatinga
+M30234,AUTORIZACAO DE PESQUISA,Mineral exploration,878.9209785,Atlantic Forest
+M30277,AUTORIZACAO DE PESQUISA,Mineral exploration,797.030843,Caatinga
+M30295,AUTORIZACAO DE PESQUISA,Mineral exploration,2.2917,Caatinga
+M30337,AUTORIZACAO DE PESQUISA,Mineral exploration,0.937462,Caatinga
+M30378,AUTORIZACAO DE PESQUISA,Mineral exploration,10.8265895,Caatinga
+M30379,AUTORIZACAO DE PESQUISA,Mineral exploration,37.258478,Atlantic Forest
+M30409,AUTORIZACAO DE PESQUISA,Mineral exploration,24.4168305,Atlantic Forest
+M30417,AUTORIZACAO DE PESQUISA,Mineral exploration,55.3835345,Atlantic Forest
+M30419,AUTORIZACAO DE PESQUISA,Mineral exploration,86.3336715,Atlantic Forest
+M30428,AUTORIZACAO DE PESQUISA,Mineral exploration,43.9743275,Atlantic Forest
+M30437,AUTORIZACAO DE PESQUISA,Mineral exploration,13.181551,Caatinga
+M30464,AUTORIZACAO DE PESQUISA,Mineral exploration,10.26004,Caatinga
+M30475,AUTORIZACAO DE PESQUISA,Mineral exploration,7.3725515,Caatinga
+M30479,AUTORIZACAO DE PESQUISA,Mineral exploration,5.6469865,Caatinga
+M30481,AUTORIZACAO DE PESQUISA,Mineral exploration,2.4708055,Caatinga
+M30494,AUTORIZACAO DE PESQUISA,Mineral exploration,12.709551,Caatinga
+M30497,AUTORIZACAO DE PESQUISA,Mineral exploration,50.0876785,Caatinga
+M30498,AUTORIZACAO DE PESQUISA,Mineral exploration,13.599698,Caatinga
+M30505,AUTORIZACAO DE PESQUISA,Mineral exploration,730.4193065,Caatinga
+M30506,AUTORIZACAO DE PESQUISA,Mineral exploration,4.001712,Caatinga
+M30514,AUTORIZACAO DE PESQUISA,Mineral exploration,5.8761085,Caatinga
+M30516,AUTORIZACAO DE PESQUISA,Mineral exploration,0.6281445,Caatinga
+M30539,AUTORIZACAO DE PESQUISA,Mineral exploration,37.541193,Caatinga
+M30542,AUTORIZACAO DE PESQUISA,Mineral exploration,90.121526,Caatinga
+M30564,AUTORIZACAO DE PESQUISA,Mineral exploration,9.0437885,Caatinga
+M30567,AUTORIZACAO DE PESQUISA,Mineral exploration,2.317911,Caatinga
+M30578,AUTORIZACAO DE PESQUISA,Mineral exploration,13.096404,Caatinga
+M30588,AUTORIZACAO DE PESQUISA,Mineral exploration,1.3277755,Caatinga
+M30596,AUTORIZACAO DE PESQUISA,Mineral exploration,7.8423755,Caatinga
+M30600,AUTORIZACAO DE PESQUISA,Mineral exploration,34.3142635,Caatinga
+M30622,AUTORIZACAO DE PESQUISA,Mineral exploration,0.120989,Caatinga
+M30624,AUTORIZACAO DE PESQUISA,Mineral exploration,10.9915015,Caatinga
+M30629,AUTORIZACAO DE PESQUISA,Mineral exploration,0.411183,Caatinga
+M30644,AUTORIZACAO DE PESQUISA,Mineral exploration,2.1845195,Caatinga
+M30646,AUTORIZACAO DE PESQUISA,Mineral exploration,3.775583,Caatinga
+M30670,AUTORIZACAO DE PESQUISA,Mineral exploration,5.800742,Caatinga
+M30696,AUTORIZACAO DE PESQUISA,Mineral exploration,19.199605,Caatinga
+M30697,AUTORIZACAO DE PESQUISA,Mineral exploration,0.0012305,Caatinga
+M30717,AUTORIZACAO DE PESQUISA,Mineral exploration,7.451171,Caatinga
+M30739,AUTORIZACAO DE PESQUISA,Mineral exploration,3.9521385,Caatinga
+M30745,AUTORIZACAO DE PESQUISA,Mineral exploration,12.3664275,Caatinga
+M30794,AUTORIZACAO DE PESQUISA,Mineral exploration,9.105868,Caatinga
+M30795,AUTORIZACAO DE PESQUISA,Mineral exploration,4.60748,Caatinga
+M30861,AUTORIZACAO DE PESQUISA,Mineral exploration,2.5557525,Caatinga
+M30917,AUTORIZACAO DE PESQUISA,Mineral exploration,2.0702705,Caatinga
+M30936,AUTORIZACAO DE PESQUISA,Mineral exploration,5.298794,Caatinga
+M30948,AUTORIZACAO DE PESQUISA,Mineral exploration,5.749574,Caatinga
+M30965,AUTORIZACAO DE PESQUISA,Mineral exploration,16.6441095,Caatinga
+M30966,AUTORIZACAO DE PESQUISA,Mineral exploration,13.285989,Caatinga
+M30989,AUTORIZACAO DE PESQUISA,Mineral exploration,4.7154355,Caatinga
+M30995,AUTORIZACAO DE PESQUISA,Mineral exploration,42.7906715,Caatinga
+M30998,AUTORIZACAO DE PESQUISA,Mineral exploration,6.6348955,Caatinga
+M31028,AUTORIZACAO DE PESQUISA,Mineral exploration,0.3095885,Caatinga
+M31041,AUTORIZACAO DE PESQUISA,Mineral exploration,30.9138185,Caatinga
+M31043,AUTORIZACAO DE PESQUISA,Mineral exploration,9.384048,Caatinga
+M31054,AUTORIZACAO DE PESQUISA,Mineral exploration,3.2859075,Caatinga
+M31063,AUTORIZACAO DE PESQUISA,Mineral exploration,17.9955715,Caatinga
+M31148,AUTORIZACAO DE PESQUISA,Mineral exploration,15.8908455,Caatinga
+M31178,AUTORIZACAO DE PESQUISA,Mineral exploration,30.384573,Caatinga
+M31217,AUTORIZACAO DE PESQUISA,Mineral exploration,5.2362695,Caatinga
+M31326,AUTORIZACAO DE PESQUISA,Mineral exploration,185.4435185,Caatinga
+M31606,AUTORIZACAO DE PESQUISA,Mineral exploration,296.805285,Caatinga
+M31624,AUTORIZACAO DE PESQUISA,Mineral exploration,25.8053255,Caatinga
+M2467,CONCESSAO DE LAVRA,Mining (exploitation title),168.4279335,Pantanal
+M2562,CONCESSAO DE LAVRA,Mining (exploitation title),19.853531,Cerrado
+M5294,CONCESSAO DE LAVRA,Mining (exploitation title),2.1895645,Atlantic Forest
+M5329,CONCESSAO DE LAVRA,Mining (exploitation title),64.133158,Atlantic Forest
+M5337,CONCESSAO DE LAVRA,Mining (exploitation title),2.5466855,Atlantic Forest
+M5416,CONCESSAO DE LAVRA,Mining (exploitation title),2.531365,Atlantic Forest
+M6132,CONCESSAO DE LAVRA,Mining (exploitation title),2.1514465,Cerrado
+M6327,CONCESSAO DE LAVRA,Mining (exploitation title),3.059244,Atlantic Forest
+M6356,CONCESSAO DE LAVRA,Mining (exploitation title),5.191768,Cerrado
+M6383,CONCESSAO DE LAVRA,Mining (exploitation title),132.019671,Atlantic Forest
+M6462,CONCESSAO DE LAVRA,Mining (exploitation title),178.546408,Atlantic Forest
+M6477,CONCESSAO DE LAVRA,Mining (exploitation title),2.2074105,Atlantic Forest
+M6483,CONCESSAO DE LAVRA,Mining (exploitation title),0.284295,Atlantic Forest
+M6502,CONCESSAO DE LAVRA,Mining (exploitation title),4.4444435,Cerrado
+M6549,CONCESSAO DE LAVRA,Mining (exploitation title),12.382421,Cerrado
+M6554,CONCESSAO DE LAVRA,Mining (exploitation title),1.1971955,Atlantic Forest
+M6704,CONCESSAO DE LAVRA,Mining (exploitation title),54.814483,Atlantic Forest
+M7051,CONCESSAO DE LAVRA,Mining (exploitation title),757.129447,Cerrado
+M7118,CONCESSAO DE LAVRA,Mining (exploitation title),1418.952759,Cerrado
+M7134,CONCESSAO DE LAVRA,Mining (exploitation title),1.0525585,Cerrado
+M7314,CONCESSAO DE LAVRA,Mining (exploitation title),11.887953,Atlantic Forest
+M7405,CONCESSAO DE LAVRA,Mining (exploitation title),6.975949,Atlantic Forest
+M7409,CONCESSAO DE LAVRA,Mining (exploitation title),4.3482085,Atlantic Forest
+M7468,CONCESSAO DE LAVRA,Mining (exploitation title),15.275928,Cerrado
+M7491,CONCESSAO DE LAVRA,Mining (exploitation title),13.373755,Atlantic Forest
+M7512,CONCESSAO DE LAVRA,Mining (exploitation title),0.4985035,Cerrado
+M7518,CONCESSAO DE LAVRA,Mining (exploitation title),86.6937345,Caatinga
+M7541,CONCESSAO DE LAVRA,Mining (exploitation title),78.0170675,Cerrado
+M7554,CONCESSAO DE LAVRA,Mining (exploitation title),18.1518935,Caatinga
+M7645,CONCESSAO DE LAVRA,Mining (exploitation title),88.889278,Caatinga
+M7656,CONCESSAO DE LAVRA,Mining (exploitation title),73.1735945,Atlantic Forest
+M7715,CONCESSAO DE LAVRA,Mining (exploitation title),50.91605,Atlantic Forest
+M7797,CONCESSAO DE LAVRA,Mining (exploitation title),41.3262505,Atlantic Forest
+M7811,CONCESSAO DE LAVRA,Mining (exploitation title),2.4086225,Caatinga
+M7816,CONCESSAO DE LAVRA,Mining (exploitation title),2.4818955,Atlantic Forest
+M7832,CONCESSAO DE LAVRA,Mining (exploitation title),7.427997,Atlantic Forest
+M7846,CONCESSAO DE LAVRA,Mining (exploitation title),2.5150645,Atlantic Forest
+M7849,CONCESSAO DE LAVRA,Mining (exploitation title),6.5785205,Atlantic Forest
+M7873,CONCESSAO DE LAVRA,Mining (exploitation title),0.3314155,Caatinga
+M7889,CONCESSAO DE LAVRA,Mining (exploitation title),37.13002,Atlantic Forest
+M7906,CONCESSAO DE LAVRA,Mining (exploitation title),415.775971,Atlantic Forest
+M7990,CONCESSAO DE LAVRA,Mining (exploitation title),14.112111,Atlantic Forest
+M8002,CONCESSAO DE LAVRA,Mining (exploitation title),372.405581,Atlantic Forest
+M8014,CONCESSAO DE LAVRA,Mining (exploitation title),34.3851475,Atlantic Forest
+M8067,CONCESSAO DE LAVRA,Mining (exploitation title),1.738447,Caatinga
+M8181,CONCESSAO DE LAVRA,Mining (exploitation title),10.193226,Atlantic Forest
+M8342,CONCESSAO DE LAVRA,Mining (exploitation title),132.4245955,Caatinga
+M8354,CONCESSAO DE LAVRA,Mining (exploitation title),7.7329925,Atlantic Forest
+M8932,CONCESSAO DE LAVRA,Mining (exploitation title),7.746202,Caatinga
+M8936,CONCESSAO DE LAVRA,Mining (exploitation title),0.1819655,Caatinga
+M9059,CONCESSAO DE LAVRA,Mining (exploitation title),14.742149,Caatinga
+M25134,CONCESSAO DE LAVRA,Mining (exploitation title),0.293747,Atlantic Forest
+M25145,CONCESSAO DE LAVRA,Mining (exploitation title),0.2522205,Atlantic Forest
+M26106,CONCESSAO DE LAVRA,Mining (exploitation title),5.4476275,Atlantic Forest
+M26348,CONCESSAO DE LAVRA,Mining (exploitation title),12.394819,Atlantic Forest
+M26529,CONCESSAO DE LAVRA,Mining (exploitation title),0.794048,Atlantic Forest
+M26984,CONCESSAO DE LAVRA,Mining (exploitation title),0.4311155,Atlantic Forest
+M28884,CONCESSAO DE LAVRA,Mining (exploitation title),7.8502825,Atlantic Forest
+M29071,CONCESSAO DE LAVRA,Mining (exploitation title),3.310048,Atlantic Forest
+M29077,CONCESSAO DE LAVRA,Mining (exploitation title),2.6368045,Atlantic Forest
+M29156,CONCESSAO DE LAVRA,Mining (exploitation title),52.757775,Atlantic Forest
+M29455,CONCESSAO DE LAVRA,Mining (exploitation title),37.7338455,Atlantic Forest
+M29477,CONCESSAO DE LAVRA,Mining (exploitation title),0.515363,Atlantic Forest
+M29487,CONCESSAO DE LAVRA,Mining (exploitation title),2.394651,Atlantic Forest
+M29875,CONCESSAO DE LAVRA,Mining (exploitation title),5.1459235,Atlantic Forest
+M29944,CONCESSAO DE LAVRA,Mining (exploitation title),50.1794335,Caatinga
+M30201,CONCESSAO DE LAVRA,Mining (exploitation title),0.5135695,Atlantic Forest
+M30277,CONCESSAO DE LAVRA,Mining (exploitation title),5.0012705,Caatinga
+M30295,CONCESSAO DE LAVRA,Mining (exploitation title),0.0793625,Caatinga
+M30494,CONCESSAO DE LAVRA,Mining (exploitation title),0.747618,Caatinga
+M30497,CONCESSAO DE LAVRA,Mining (exploitation title),0.6097465,Caatinga
+M30505,CONCESSAO DE LAVRA,Mining (exploitation title),22.313259,Caatinga
+M30542,CONCESSAO DE LAVRA,Mining (exploitation title),3.794223,Caatinga
+M30596,CONCESSAO DE LAVRA,Mining (exploitation title),0.2956915,Caatinga
+M30995,CONCESSAO DE LAVRA,Mining (exploitation title),0.3458565,Caatinga
+M31028,CONCESSAO DE LAVRA,Mining (exploitation title),1.6299675,Caatinga
+M31043,CONCESSAO DE LAVRA,Mining (exploitation title),2.194822,Caatinga
+M7118,DADO NAO CADASTRADO,not a threat (no active holder),7.24915,Cerrado
+M7906,DADO NAO CADASTRADO,not a threat (no active holder),20.4861085,Atlantic Forest
+M2467,DIREITO DE REQUERER A LAVRA,Mining (requested),3.9069995,Pantanal
+M2562,DIREITO DE REQUERER A LAVRA,Mining (requested),10.981531,Cerrado
+M5294,DIREITO DE REQUERER A LAVRA,Mining (requested),2.3955245,Atlantic Forest
+M5329,DIREITO DE REQUERER A LAVRA,Mining (requested),25.0348805,Atlantic Forest
+M5416,DIREITO DE REQUERER A LAVRA,Mining (requested),0.1570625,Atlantic Forest
+M6132,DIREITO DE REQUERER A LAVRA,Mining (requested),4.6375025,Cerrado
+M6327,DIREITO DE REQUERER A LAVRA,Mining (requested),0.171634,Atlantic Forest
+M6383,DIREITO DE REQUERER A LAVRA,Mining (requested),7.6100455,Atlantic Forest
+M6462,DIREITO DE REQUERER A LAVRA,Mining (requested),20.428315,Atlantic Forest
+M6527,DIREITO DE REQUERER A LAVRA,Mining (requested),0.192685,Atlantic Forest
+M6549,DIREITO DE REQUERER A LAVRA,Mining (requested),1.8868895,Cerrado
+M6704,DIREITO DE REQUERER A LAVRA,Mining (requested),17.4136595,Atlantic Forest
+M7051,DIREITO DE REQUERER A LAVRA,Mining (requested),91.9310275,Cerrado
+M7118,DIREITO DE REQUERER A LAVRA,Mining (requested),263.3640185,Cerrado
+M7314,DIREITO DE REQUERER A LAVRA,Mining (requested),4.6088395,Atlantic Forest
+M7405,DIREITO DE REQUERER A LAVRA,Mining (requested),0.3494845,Atlantic Forest
+M7409,DIREITO DE REQUERER A LAVRA,Mining (requested),2.295238,Atlantic Forest
+M7468,DIREITO DE REQUERER A LAVRA,Mining (requested),10.5421495,Cerrado
+M7491,DIREITO DE REQUERER A LAVRA,Mining (requested),0.496396,Atlantic Forest
+M7495,DIREITO DE REQUERER A LAVRA,Mining (requested),0.238208,Cerrado
+M7512,DIREITO DE REQUERER A LAVRA,Mining (requested),1.338705,Cerrado
+M7518,DIREITO DE REQUERER A LAVRA,Mining (requested),16.8878055,Caatinga
+M7645,DIREITO DE REQUERER A LAVRA,Mining (requested),51.9291165,Caatinga
+M7656,DIREITO DE REQUERER A LAVRA,Mining (requested),63.0391705,Atlantic Forest
+M7690,DIREITO DE REQUERER A LAVRA,Mining (requested),2.5261055,Atlantic Forest
+M7797,DIREITO DE REQUERER A LAVRA,Mining (requested),5.55524,Atlantic Forest
+M7811,DIREITO DE REQUERER A LAVRA,Mining (requested),0.619619,Caatinga
+M7832,DIREITO DE REQUERER A LAVRA,Mining (requested),17.890922,Atlantic Forest
+M7849,DIREITO DE REQUERER A LAVRA,Mining (requested),8.04432,Atlantic Forest
+M7889,DIREITO DE REQUERER A LAVRA,Mining (requested),16.221734,Atlantic Forest
+M7906,DIREITO DE REQUERER A LAVRA,Mining (requested),60.639471,Atlantic Forest
+M7939,DIREITO DE REQUERER A LAVRA,Mining (requested),4.8623435,Atlantic Forest
+M7952,DIREITO DE REQUERER A LAVRA,Mining (requested),39.3155525,Atlantic Forest
+M7990,DIREITO DE REQUERER A LAVRA,Mining (requested),0.4938695,Atlantic Forest
+M8002,DIREITO DE REQUERER A LAVRA,Mining (requested),45.4565395,Atlantic Forest
+M8014,DIREITO DE REQUERER A LAVRA,Mining (requested),4.4115555,Atlantic Forest
+M8181,DIREITO DE REQUERER A LAVRA,Mining (requested),6.6283885,Atlantic Forest
+M8342,DIREITO DE REQUERER A LAVRA,Mining (requested),3.3846105,Caatinga
+M8354,DIREITO DE REQUERER A LAVRA,Mining (requested),237.5508035,Atlantic Forest
+M8932,DIREITO DE REQUERER A LAVRA,Mining (requested),2.2519685,Caatinga
+M8936,DIREITO DE REQUERER A LAVRA,Mining (requested),0.0148695,Caatinga
+M8959,DIREITO DE REQUERER A LAVRA,Mining (requested),8.8287395,Caatinga
+M25134,DIREITO DE REQUERER A LAVRA,Mining (requested),0.2438315,Atlantic Forest
+M25145,DIREITO DE REQUERER A LAVRA,Mining (requested),6.0646885,Atlantic Forest
+M25178,DIREITO DE REQUERER A LAVRA,Mining (requested),0.0190225,Atlantic Forest
+M26106,DIREITO DE REQUERER A LAVRA,Mining (requested),1.0306155,Atlantic Forest
+M26348,DIREITO DE REQUERER A LAVRA,Mining (requested),1.297935,Atlantic Forest
+M26984,DIREITO DE REQUERER A LAVRA,Mining (requested),5.7650915,Atlantic Forest
+M29156,DIREITO DE REQUERER A LAVRA,Mining (requested),12.437116,Atlantic Forest
+M29455,DIREITO DE REQUERER A LAVRA,Mining (requested),5.6684125,Atlantic Forest
+M29487,DIREITO DE REQUERER A LAVRA,Mining (requested),0.07019,Atlantic Forest
+M29917,DIREITO DE REQUERER A LAVRA,Mining (requested),10.459648,Atlantic Forest
+M29944,DIREITO DE REQUERER A LAVRA,Mining (requested),5.5416725,Caatinga
+M30201,DIREITO DE REQUERER A LAVRA,Mining (requested),0.020084,Atlantic Forest
+M30203,DIREITO DE REQUERER A LAVRA,Mining (requested),7.3743085,Caatinga
+M30505,DIREITO DE REQUERER A LAVRA,Mining (requested),17.638428,Caatinga
+M30578,DIREITO DE REQUERER A LAVRA,Mining (requested),4.8659385,Caatinga
+M30697,DIREITO DE REQUERER A LAVRA,Mining (requested),2.648091,Caatinga
+M30745,DIREITO DE REQUERER A LAVRA,Mining (requested),1.111359,Caatinga
+M30795,DIREITO DE REQUERER A LAVRA,Mining (requested),0.751155,Caatinga
+M31028,DIREITO DE REQUERER A LAVRA,Mining (requested),13.025818,Caatinga
+M31063,DIREITO DE REQUERER A LAVRA,Mining (requested),0.0294375,Caatinga
+M31606,DIREITO DE REQUERER A LAVRA,Mining (requested),2.291305,Caatinga
+M380,DISPONIBILIDADE,not a threat (no active holder),52.8394805,Amazon
+M2455,DISPONIBILIDADE,not a threat (no active holder),61.1777885,Pantanal
+M2467,DISPONIBILIDADE,not a threat (no active holder),3.720279,Pantanal
+M2562,DISPONIBILIDADE,not a threat (no active holder),67.1459195,Cerrado
+M5294,DISPONIBILIDADE,not a threat (no active holder),56.720586,Atlantic Forest
+M5329,DISPONIBILIDADE,not a threat (no active holder),88.7335125,Atlantic Forest
+M5337,DISPONIBILIDADE,not a threat (no active holder),15.989633,Atlantic Forest
+M5416,DISPONIBILIDADE,not a threat (no active holder),11.3450165,Atlantic Forest
+M5459,DISPONIBILIDADE,not a threat (no active holder),0.3367125,Atlantic Forest
+M6132,DISPONIBILIDADE,not a threat (no active holder),25.6702035,Cerrado
+M6327,DISPONIBILIDADE,not a threat (no active holder),0.9972605,Atlantic Forest
+M6356,DISPONIBILIDADE,not a threat (no active holder),40.846981,Cerrado
+M6383,DISPONIBILIDADE,not a threat (no active holder),19.004268,Atlantic Forest
+M6462,DISPONIBILIDADE,not a threat (no active holder),228.6471595,Atlantic Forest
+M6477,DISPONIBILIDADE,not a threat (no active holder),0.494286,Atlantic Forest
+M6502,DISPONIBILIDADE,not a threat (no active holder),0.3776115,Cerrado
+M6527,DISPONIBILIDADE,not a threat (no active holder),9.5146215,Atlantic Forest
+M6549,DISPONIBILIDADE,not a threat (no active holder),2.952776,Cerrado
+M6554,DISPONIBILIDADE,not a threat (no active holder),0.391654,Atlantic Forest
+M6650,DISPONIBILIDADE,not a threat (no active holder),0.0262815,Atlantic Forest
+M6704,DISPONIBILIDADE,not a threat (no active holder),102.6729595,Atlantic Forest
+M7028,DISPONIBILIDADE,not a threat (no active holder),0.3641895,Cerrado
+M7034,DISPONIBILIDADE,not a threat (no active holder),15.413358,Cerrado
+M7051,DISPONIBILIDADE,not a threat (no active holder),95.444153,Cerrado
+M7118,DISPONIBILIDADE,not a threat (no active holder),1858.058868,Cerrado
+M7314,DISPONIBILIDADE,not a threat (no active holder),9.0516605,Atlantic Forest
+M7405,DISPONIBILIDADE,not a threat (no active holder),0.4673255,Atlantic Forest
+M7409,DISPONIBILIDADE,not a threat (no active holder),39.6872265,Atlantic Forest
+M7468,DISPONIBILIDADE,not a threat (no active holder),197.583076,Cerrado
+M7475,DISPONIBILIDADE,not a threat (no active holder),6.201519,Caatinga
+M7491,DISPONIBILIDADE,not a threat (no active holder),7.500018,Atlantic Forest
+M7512,DISPONIBILIDADE,not a threat (no active holder),10.2261085,Cerrado
+M7518,DISPONIBILIDADE,not a threat (no active holder),280.41704,Caatinga
+M7541,DISPONIBILIDADE,not a threat (no active holder),236.1006555,Cerrado
+M7554,DISPONIBILIDADE,not a threat (no active holder),21.756545,Caatinga
+M7610,DISPONIBILIDADE,not a threat (no active holder),15.330192,Caatinga
+M7645,DISPONIBILIDADE,not a threat (no active holder),602.006764,Caatinga
+M7656,DISPONIBILIDADE,not a threat (no active holder),146.0670935,Atlantic Forest
+M7690,DISPONIBILIDADE,not a threat (no active holder),16.806383,Atlantic Forest
+M7715,DISPONIBILIDADE,not a threat (no active holder),54.3240755,Atlantic Forest
+M7797,DISPONIBILIDADE,not a threat (no active holder),55.2045805,Atlantic Forest
+M7811,DISPONIBILIDADE,not a threat (no active holder),18.513239,Caatinga
+M7832,DISPONIBILIDADE,not a threat (no active holder),13.385215,Atlantic Forest
+M7846,DISPONIBILIDADE,not a threat (no active holder),5.6257345,Atlantic Forest
+M7849,DISPONIBILIDADE,not a threat (no active holder),2.26467,Atlantic Forest
+M7873,DISPONIBILIDADE,not a threat (no active holder),76.7601015,Caatinga
+M7889,DISPONIBILIDADE,not a threat (no active holder),54.096642,Atlantic Forest
+M7906,DISPONIBILIDADE,not a threat (no active holder),367.850346,Atlantic Forest
+M7939,DISPONIBILIDADE,not a threat (no active holder),4.497497,Atlantic Forest
+M7952,DISPONIBILIDADE,not a threat (no active holder),96.824436,Atlantic Forest
+M7990,DISPONIBILIDADE,not a threat (no active holder),8.7355145,Atlantic Forest
+M8002,DISPONIBILIDADE,not a threat (no active holder),205.2933605,Atlantic Forest
+M8003,DISPONIBILIDADE,not a threat (no active holder),9.719778,Caatinga
+M8014,DISPONIBILIDADE,not a threat (no active holder),224.4181275,Atlantic Forest
+M8067,DISPONIBILIDADE,not a threat (no active holder),0.750202,Caatinga
+M8088,DISPONIBILIDADE,not a threat (no active holder),1.4038015,Caatinga
+M8181,DISPONIBILIDADE,not a threat (no active holder),0.153719,Atlantic Forest
+M8217,DISPONIBILIDADE,not a threat (no active holder),0.2327255,Atlantic Forest
+M8342,DISPONIBILIDADE,not a threat (no active holder),371.2036455,Caatinga
+M8354,DISPONIBILIDADE,not a threat (no active holder),121.9793035,Atlantic Forest
+M8822,DISPONIBILIDADE,not a threat (no active holder),70.8948265,Caatinga
+M8932,DISPONIBILIDADE,not a threat (no active holder),39.58699,Caatinga
+M8936,DISPONIBILIDADE,not a threat (no active holder),0.0068825,Caatinga
+M8959,DISPONIBILIDADE,not a threat (no active holder),63.966399,Caatinga
+M9059,DISPONIBILIDADE,not a threat (no active holder),48.7843535,Caatinga
+M9061,DISPONIBILIDADE,not a threat (no active holder),2.10939,Atlantic Forest
+M13981,DISPONIBILIDADE,not a threat (no active holder),26.8241055,Amazon
+M14616,DISPONIBILIDADE,not a threat (no active holder),0.092798,Amazon
+M15169,DISPONIBILIDADE,not a threat (no active holder),74.673811,Amazon
+M25134,DISPONIBILIDADE,not a threat (no active holder),3.3084945,Atlantic Forest
+M25145,DISPONIBILIDADE,not a threat (no active holder),0.441175,Atlantic Forest
+M25685,DISPONIBILIDADE,not a threat (no active holder),0.2552895,Atlantic Forest
+M25732,DISPONIBILIDADE,not a threat (no active holder),0.935623,Cerrado
+M26106,DISPONIBILIDADE,not a threat (no active holder),6.6442235,Atlantic Forest
+M26197,DISPONIBILIDADE,not a threat (no active holder),7.9720135,Cerrado
+M26348,DISPONIBILIDADE,not a threat (no active holder),17.1220855,Atlantic Forest
+M26529,DISPONIBILIDADE,not a threat (no active holder),1.492205,Atlantic Forest
+M26984,DISPONIBILIDADE,not a threat (no active holder),8.901709,Atlantic Forest
+M27485,DISPONIBILIDADE,not a threat (no active holder),19.276132,Atlantic Forest
+M28365,DISPONIBILIDADE,not a threat (no active holder),2.2394765,Cerrado
+M28388,DISPONIBILIDADE,not a threat (no active holder),0.956165,Cerrado
+M28401,DISPONIBILIDADE,not a threat (no active holder),2.3381725,Caatinga
+M28471,DISPONIBILIDADE,not a threat (no active holder),0.783237,Cerrado
+M28884,DISPONIBILIDADE,not a threat (no active holder),15.220131,Atlantic Forest
+M29059,DISPONIBILIDADE,not a threat (no active holder),5.8307805,Atlantic Forest
+M29071,DISPONIBILIDADE,not a threat (no active holder),7.873965,Atlantic Forest
+M29156,DISPONIBILIDADE,not a threat (no active holder),52.273097,Atlantic Forest
+M29239,DISPONIBILIDADE,not a threat (no active holder),30.0052215,Caatinga
+M29297,DISPONIBILIDADE,not a threat (no active holder),15.717048,Atlantic Forest
+M29420,DISPONIBILIDADE,not a threat (no active holder),3.2206755,Atlantic Forest
+M29455,DISPONIBILIDADE,not a threat (no active holder),39.812367,Atlantic Forest
+M29477,DISPONIBILIDADE,not a threat (no active holder),7.573673,Atlantic Forest
+M29487,DISPONIBILIDADE,not a threat (no active holder),1.592011,Atlantic Forest
+M29875,DISPONIBILIDADE,not a threat (no active holder),39.283409,Atlantic Forest
+M29917,DISPONIBILIDADE,not a threat (no active holder),6.6281805,Atlantic Forest
+M29944,DISPONIBILIDADE,not a threat (no active holder),44.162372,Caatinga
+M29950,DISPONIBILIDADE,not a threat (no active holder),16.0653405,Atlantic Forest
+M30201,DISPONIBILIDADE,not a threat (no active holder),16.0078055,Atlantic Forest
+M30203,DISPONIBILIDADE,not a threat (no active holder),14.3598355,Caatinga
+M30234,DISPONIBILIDADE,not a threat (no active holder),29.756076,Atlantic Forest
+M30277,DISPONIBILIDADE,not a threat (no active holder),11.662288,Caatinga
+M30379,DISPONIBILIDADE,not a threat (no active holder),1.91467,Atlantic Forest
+M30419,DISPONIBILIDADE,not a threat (no active holder),18.3333095,Atlantic Forest
+M30428,DISPONIBILIDADE,not a threat (no active holder),27.7311335,Atlantic Forest
+M30494,DISPONIBILIDADE,not a threat (no active holder),9.5624275,Caatinga
+M30497,DISPONIBILIDADE,not a threat (no active holder),3.959403,Caatinga
+M30505,DISPONIBILIDADE,not a threat (no active holder),18.848554,Caatinga
+M30529,DISPONIBILIDADE,not a threat (no active holder),3.186478,Caatinga
+M30536,DISPONIBILIDADE,not a threat (no active holder),3.8559605,Caatinga
+M30542,DISPONIBILIDADE,not a threat (no active holder),2.354995,Caatinga
+M30588,DISPONIBILIDADE,not a threat (no active holder),6.773986,Caatinga
+M30624,DISPONIBILIDADE,not a threat (no active holder),5.4094465,Caatinga
+M30696,DISPONIBILIDADE,not a threat (no active holder),5.4078065,Caatinga
+M30697,DISPONIBILIDADE,not a threat (no active holder),1.1964325,Caatinga
+M30707,DISPONIBILIDADE,not a threat (no active holder),3.6049675,Caatinga
+M30728,DISPONIBILIDADE,not a threat (no active holder),1.646304,Caatinga
+M30745,DISPONIBILIDADE,not a threat (no active holder),1.2943425,Caatinga
+M30794,DISPONIBILIDADE,not a threat (no active holder),0.4212905,Caatinga
+M30795,DISPONIBILIDADE,not a threat (no active holder),3.7865545,Caatinga
+M30861,DISPONIBILIDADE,not a threat (no active holder),1.5309995,Caatinga
+M30965,DISPONIBILIDADE,not a threat (no active holder),10.291529,Caatinga
+M30977,DISPONIBILIDADE,not a threat (no active holder),4.1912465,Caatinga
+M30995,DISPONIBILIDADE,not a threat (no active holder),0.5020715,Caatinga
+M31028,DISPONIBILIDADE,not a threat (no active holder),0.5646245,Caatinga
+M31606,DISPONIBILIDADE,not a threat (no active holder),43.549717,Caatinga
+M7051,LAVRA GARIMPEIRA,Mining (exploitation title),0.5888085,Cerrado
+M7118,LAVRA GARIMPEIRA,Mining (exploitation title),5.741573,Cerrado
+M7512,LAVRA GARIMPEIRA,Mining (exploitation title),1.0174795,Cerrado
+M7518,LAVRA GARIMPEIRA,Mining (exploitation title),1.43125,Caatinga
+M7554,LAVRA GARIMPEIRA,Mining (exploitation title),10.1655,Caatinga
+M7645,LAVRA GARIMPEIRA,Mining (exploitation title),0.607325,Caatinga
+M7656,LAVRA GARIMPEIRA,Mining (exploitation title),0.52719,Atlantic Forest
+M7715,LAVRA GARIMPEIRA,Mining (exploitation title),0.2585035,Atlantic Forest
+M7797,LAVRA GARIMPEIRA,Mining (exploitation title),1.0057805,Atlantic Forest
+M7873,LAVRA GARIMPEIRA,Mining (exploitation title),0.5106155,Caatinga
+M7889,LAVRA GARIMPEIRA,Mining (exploitation title),2.5652285,Atlantic Forest
+M8014,LAVRA GARIMPEIRA,Mining (exploitation title),0.5539045,Atlantic Forest
+M8342,LAVRA GARIMPEIRA,Mining (exploitation title),16.337806,Caatinga
+M8959,LAVRA GARIMPEIRA,Mining (exploitation title),0.1035605,Caatinga
+M9059,LAVRA GARIMPEIRA,Mining (exploitation title),1.473785,Caatinga
+M29297,LAVRA GARIMPEIRA,Mining (exploitation title),0.507195,Atlantic Forest
+M2467,LICENCIAMENTO,Mining (exploitation title),0.082216,Pantanal
+M2562,LICENCIAMENTO,Mining (exploitation title),3.6923455,Cerrado
+M5294,LICENCIAMENTO,Mining (exploitation title),2.1158065,Atlantic Forest
+M5329,LICENCIAMENTO,Mining (exploitation title),3.846138,Atlantic Forest
+M5337,LICENCIAMENTO,Mining (exploitation title),0.77823,Atlantic Forest
+M5416,LICENCIAMENTO,Mining (exploitation title),0.136195,Atlantic Forest
+M6132,LICENCIAMENTO,Mining (exploitation title),12.7909175,Cerrado
+M6356,LICENCIAMENTO,Mining (exploitation title),0.1823585,Cerrado
+M6383,LICENCIAMENTO,Mining (exploitation title),0.4510395,Atlantic Forest
+M6462,LICENCIAMENTO,Mining (exploitation title),16.598743,Atlantic Forest
+M6527,LICENCIAMENTO,Mining (exploitation title),0.0466855,Atlantic Forest
+M6549,LICENCIAMENTO,Mining (exploitation title),0.5239525,Cerrado
+M6704,LICENCIAMENTO,Mining (exploitation title),9.673292,Atlantic Forest
+M7118,LICENCIAMENTO,Mining (exploitation title),12.3753435,Cerrado
+M7314,LICENCIAMENTO,Mining (exploitation title),0.0165335,Atlantic Forest
+M7405,LICENCIAMENTO,Mining (exploitation title),0.9833555,Atlantic Forest
+M7409,LICENCIAMENTO,Mining (exploitation title),2.693123,Atlantic Forest
+M7468,LICENCIAMENTO,Mining (exploitation title),1.483504,Cerrado
+M7475,LICENCIAMENTO,Mining (exploitation title),0.097862,Caatinga
+M7491,LICENCIAMENTO,Mining (exploitation title),0.423367,Atlantic Forest
+M7512,LICENCIAMENTO,Mining (exploitation title),0.2419465,Cerrado
+M7518,LICENCIAMENTO,Mining (exploitation title),0.749163,Caatinga
+M7541,LICENCIAMENTO,Mining (exploitation title),0.6963755,Cerrado
+M7554,LICENCIAMENTO,Mining (exploitation title),0.5384275,Caatinga
+M7645,LICENCIAMENTO,Mining (exploitation title),0.4716555,Caatinga
+M7656,LICENCIAMENTO,Mining (exploitation title),1.9762175,Atlantic Forest
+M7690,LICENCIAMENTO,Mining (exploitation title),0.655285,Atlantic Forest
+M7751,LICENCIAMENTO,Mining (exploitation title),0.140959,Caatinga
+M7797,LICENCIAMENTO,Mining (exploitation title),0.186063,Atlantic Forest
+M7832,LICENCIAMENTO,Mining (exploitation title),1.4981045,Atlantic Forest
+M7849,LICENCIAMENTO,Mining (exploitation title),0.676167,Atlantic Forest
+M7889,LICENCIAMENTO,Mining (exploitation title),0.1180165,Atlantic Forest
+M7906,LICENCIAMENTO,Mining (exploitation title),8.3101785,Atlantic Forest
+M8002,LICENCIAMENTO,Mining (exploitation title),1.489548,Atlantic Forest
+M8014,LICENCIAMENTO,Mining (exploitation title),1.8132575,Atlantic Forest
+M8342,LICENCIAMENTO,Mining (exploitation title),3.596149,Caatinga
+M8354,LICENCIAMENTO,Mining (exploitation title),1.0835605,Atlantic Forest
+M8822,LICENCIAMENTO,Mining (exploitation title),0.7350895,Caatinga
+M8932,LICENCIAMENTO,Mining (exploitation title),0.920241,Caatinga
+M8936,LICENCIAMENTO,Mining (exploitation title),0.4505055,Caatinga
+M8959,LICENCIAMENTO,Mining (exploitation title),0.0747355,Caatinga
+M9059,LICENCIAMENTO,Mining (exploitation title),0.073327,Caatinga
+M25685,LICENCIAMENTO,Mining (exploitation title),0.039246,Atlantic Forest
+M26106,LICENCIAMENTO,Mining (exploitation title),1.5102085,Atlantic Forest
+M26197,LICENCIAMENTO,Mining (exploitation title),0.0603685,Cerrado
+M26529,LICENCIAMENTO,Mining (exploitation title),0.5888225,Atlantic Forest
+M29156,LICENCIAMENTO,Mining (exploitation title),1.6531225,Atlantic Forest
+M29199,LICENCIAMENTO,Mining (exploitation title),0.047525,Atlantic Forest
+M29239,LICENCIAMENTO,Mining (exploitation title),0.1407575,Caatinga
+M29395,LICENCIAMENTO,Mining (exploitation title),0.4534915,Atlantic Forest
+M30234,LICENCIAMENTO,Mining (exploitation title),0.5063165,Atlantic Forest
+M30505,LICENCIAMENTO,Mining (exploitation title),0.0031035,Caatinga
+M30600,LICENCIAMENTO,Mining (exploitation title),0.0706035,Caatinga
+M30995,LICENCIAMENTO,Mining (exploitation title),0.7236625,Caatinga
+M31043,LICENCIAMENTO,Mining (exploitation title),0.203469,Caatinga
+M7118,RECONHECIMENTO GEOLOGICO,Mineral exploration,0.107265,Cerrado
+M8342,RECONHECIMENTO GEOLOGICO,Mineral exploration,0.052695,Caatinga
+M2467,REGISTRO DE EXTRACAO,Mining (exploitation title),0.1366065,Pantanal
+M5294,REGISTRO DE EXTRACAO,Mining (exploitation title),0.383891,Atlantic Forest
+M5329,REGISTRO DE EXTRACAO,Mining (exploitation title),0.247778,Atlantic Forest
+M5337,REGISTRO DE EXTRACAO,Mining (exploitation title),0.050258,Atlantic Forest
+M6132,REGISTRO DE EXTRACAO,Mining (exploitation title),0.211581,Cerrado
+M6356,REGISTRO DE EXTRACAO,Mining (exploitation title),0.049827,Cerrado
+M6383,REGISTRO DE EXTRACAO,Mining (exploitation title),0.050053,Atlantic Forest
+M6462,REGISTRO DE EXTRACAO,Mining (exploitation title),0.1433375,Atlantic Forest
+M6527,REGISTRO DE EXTRACAO,Mining (exploitation title),0.065565,Atlantic Forest
+M6549,REGISTRO DE EXTRACAO,Mining (exploitation title),0.1485615,Cerrado
+M6554,REGISTRO DE EXTRACAO,Mining (exploitation title),0.049004,Atlantic Forest
+M7118,REGISTRO DE EXTRACAO,Mining (exploitation title),0.2246025,Cerrado
+M7645,REGISTRO DE EXTRACAO,Mining (exploitation title),0.4293205,Caatinga
+M7656,REGISTRO DE EXTRACAO,Mining (exploitation title),0.067051,Atlantic Forest
+M7715,REGISTRO DE EXTRACAO,Mining (exploitation title),0.028591,Atlantic Forest
+M7906,REGISTRO DE EXTRACAO,Mining (exploitation title),0.1524775,Atlantic Forest
+M8014,REGISTRO DE EXTRACAO,Mining (exploitation title),0.050502,Atlantic Forest
+M8342,REGISTRO DE EXTRACAO,Mining (exploitation title),0.0490425,Caatinga
+M8354,REGISTRO DE EXTRACAO,Mining (exploitation title),0.010926,Atlantic Forest
+M8932,REGISTRO DE EXTRACAO,Mining (exploitation title),0.0976365,Caatinga
+M25145,REGISTRO DE EXTRACAO,Mining (exploitation title),0.0068635,Atlantic Forest
+M1405,REQUERIMENTO DE LAVRA,Mining (requested),10.066253,Amazon
+M2467,REQUERIMENTO DE LAVRA,Mining (requested),42.231422,Pantanal
+M2562,REQUERIMENTO DE LAVRA,Mining (requested),55.348307,Cerrado
+M5294,REQUERIMENTO DE LAVRA,Mining (requested),33.3206535,Atlantic Forest
+M5329,REQUERIMENTO DE LAVRA,Mining (requested),42.5575285,Atlantic Forest
+M5337,REQUERIMENTO DE LAVRA,Mining (requested),11.2115915,Atlantic Forest
+M5416,REQUERIMENTO DE LAVRA,Mining (requested),30.9896645,Atlantic Forest
+M5459,REQUERIMENTO DE LAVRA,Mining (requested),0.3306765,Atlantic Forest
+M6132,REQUERIMENTO DE LAVRA,Mining (requested),25.780909,Cerrado
+M6327,REQUERIMENTO DE LAVRA,Mining (requested),0.5930185,Atlantic Forest
+M6356,REQUERIMENTO DE LAVRA,Mining (requested),3.778031,Cerrado
+M6383,REQUERIMENTO DE LAVRA,Mining (requested),131.647585,Atlantic Forest
+M6462,REQUERIMENTO DE LAVRA,Mining (requested),270.4505545,Atlantic Forest
+M6483,REQUERIMENTO DE LAVRA,Mining (requested),0.0740055,Atlantic Forest
+M6502,REQUERIMENTO DE LAVRA,Mining (requested),6.4372465,Cerrado
+M6527,REQUERIMENTO DE LAVRA,Mining (requested),0.0687595,Atlantic Forest
+M6549,REQUERIMENTO DE LAVRA,Mining (requested),17.5343435,Cerrado
+M6562,REQUERIMENTO DE LAVRA,Mining (requested),0.5042425,Cerrado
+M6650,REQUERIMENTO DE LAVRA,Mining (requested),19.2698035,Atlantic Forest
+M6704,REQUERIMENTO DE LAVRA,Mining (requested),166.9080445,Atlantic Forest
+M7034,REQUERIMENTO DE LAVRA,Mining (requested),13.805153,Cerrado
+M7051,REQUERIMENTO DE LAVRA,Mining (requested),155.222286,Cerrado
+M7118,REQUERIMENTO DE LAVRA,Mining (requested),1965.400974,Cerrado
+M7314,REQUERIMENTO DE LAVRA,Mining (requested),16.6978505,Atlantic Forest
+M7405,REQUERIMENTO DE LAVRA,Mining (requested),15.5508595,Atlantic Forest
+M7409,REQUERIMENTO DE LAVRA,Mining (requested),13.0506065,Atlantic Forest
+M7468,REQUERIMENTO DE LAVRA,Mining (requested),115.4720595,Cerrado
+M7491,REQUERIMENTO DE LAVRA,Mining (requested),0.487941,Atlantic Forest
+M7512,REQUERIMENTO DE LAVRA,Mining (requested),10.367633,Cerrado
+M7518,REQUERIMENTO DE LAVRA,Mining (requested),117.91404,Caatinga
+M7541,REQUERIMENTO DE LAVRA,Mining (requested),128.8113055,Cerrado
+M7554,REQUERIMENTO DE LAVRA,Mining (requested),11.3362805,Caatinga
+M7610,REQUERIMENTO DE LAVRA,Mining (requested),27.990867,Caatinga
+M7645,REQUERIMENTO DE LAVRA,Mining (requested),112.191751,Caatinga
+M7656,REQUERIMENTO DE LAVRA,Mining (requested),537.223482,Atlantic Forest
+M7690,REQUERIMENTO DE LAVRA,Mining (requested),0.9895735,Atlantic Forest
+M7715,REQUERIMENTO DE LAVRA,Mining (requested),53.5488135,Atlantic Forest
+M7797,REQUERIMENTO DE LAVRA,Mining (requested),72.7101865,Atlantic Forest
+M7811,REQUERIMENTO DE LAVRA,Mining (requested),4.197912,Caatinga
+M7816,REQUERIMENTO DE LAVRA,Mining (requested),18.106578,Atlantic Forest
+M7832,REQUERIMENTO DE LAVRA,Mining (requested),26.6612045,Atlantic Forest
+M7846,REQUERIMENTO DE LAVRA,Mining (requested),8.0175985,Atlantic Forest
+M7849,REQUERIMENTO DE LAVRA,Mining (requested),42.1537555,Atlantic Forest
+M7873,REQUERIMENTO DE LAVRA,Mining (requested),6.2120185,Caatinga
+M7889,REQUERIMENTO DE LAVRA,Mining (requested),44.091965,Atlantic Forest
+M7906,REQUERIMENTO DE LAVRA,Mining (requested),1113.6896375,Atlantic Forest
+M7939,REQUERIMENTO DE LAVRA,Mining (requested),1.85668,Atlantic Forest
+M7952,REQUERIMENTO DE LAVRA,Mining (requested),89.7302665,Atlantic Forest
+M7990,REQUERIMENTO DE LAVRA,Mining (requested),22.602833,Atlantic Forest
+M8002,REQUERIMENTO DE LAVRA,Mining (requested),938.445484,Atlantic Forest
+M8014,REQUERIMENTO DE LAVRA,Mining (requested),106.733215,Atlantic Forest
+M8052,REQUERIMENTO DE LAVRA,Mining (requested),1e-06,Caatinga
+M8067,REQUERIMENTO DE LAVRA,Mining (requested),0.6063655,Caatinga
+M8088,REQUERIMENTO DE LAVRA,Mining (requested),5.619579,Caatinga
+M8181,REQUERIMENTO DE LAVRA,Mining (requested),5.2227305,Atlantic Forest
+M8217,REQUERIMENTO DE LAVRA,Mining (requested),8.0758345,Atlantic Forest
+M8342,REQUERIMENTO DE LAVRA,Mining (requested),53.890115,Caatinga
+M8354,REQUERIMENTO DE LAVRA,Mining (requested),44.405042,Atlantic Forest
+M8568,REQUERIMENTO DE LAVRA,Mining (requested),15.888789,Atlantic Forest
+M8932,REQUERIMENTO DE LAVRA,Mining (requested),11.579513,Caatinga
+M8936,REQUERIMENTO DE LAVRA,Mining (requested),6.579937,Caatinga
+M8959,REQUERIMENTO DE LAVRA,Mining (requested),14.9386055,Caatinga
+M9059,REQUERIMENTO DE LAVRA,Mining (requested),4.3528995,Caatinga
+M9061,REQUERIMENTO DE LAVRA,Mining (requested),25.7705465,Atlantic Forest
+M25134,REQUERIMENTO DE LAVRA,Mining (requested),1.001206,Atlantic Forest
+M25145,REQUERIMENTO DE LAVRA,Mining (requested),0.066827,Atlantic Forest
+M26106,REQUERIMENTO DE LAVRA,Mining (requested),27.120483,Atlantic Forest
+M26197,REQUERIMENTO DE LAVRA,Mining (requested),0.486222,Cerrado
+M26348,REQUERIMENTO DE LAVRA,Mining (requested),10.127596,Atlantic Forest
+M26529,REQUERIMENTO DE LAVRA,Mining (requested),3.8293585,Atlantic Forest
+M26984,REQUERIMENTO DE LAVRA,Mining (requested),6.165954,Atlantic Forest
+M27485,REQUERIMENTO DE LAVRA,Mining (requested),4.534203,Atlantic Forest
+M28365,REQUERIMENTO DE LAVRA,Mining (requested),0.1628505,Cerrado
+M28388,REQUERIMENTO DE LAVRA,Mining (requested),0.642032,Cerrado
+M28401,REQUERIMENTO DE LAVRA,Mining (requested),7.600819,Caatinga
+M28884,REQUERIMENTO DE LAVRA,Mining (requested),13.4417935,Atlantic Forest
+M29059,REQUERIMENTO DE LAVRA,Mining (requested),5.738847,Atlantic Forest
+M29071,REQUERIMENTO DE LAVRA,Mining (requested),18.7968355,Atlantic Forest
+M29077,REQUERIMENTO DE LAVRA,Mining (requested),13.581487,Atlantic Forest
+M29156,REQUERIMENTO DE LAVRA,Mining (requested),167.65045,Atlantic Forest
+M29159,REQUERIMENTO DE LAVRA,Mining (requested),5.1557845,Atlantic Forest
+M29199,REQUERIMENTO DE LAVRA,Mining (requested),6.65224,Atlantic Forest
+M29239,REQUERIMENTO DE LAVRA,Mining (requested),0.36869,Caatinga
+M29339,REQUERIMENTO DE LAVRA,Mining (requested),0.335662,Atlantic Forest
+M29417,REQUERIMENTO DE LAVRA,Mining (requested),7.8940565,Atlantic Forest
+M29420,REQUERIMENTO DE LAVRA,Mining (requested),11.9333825,Atlantic Forest
+M29424,REQUERIMENTO DE LAVRA,Mining (requested),20.051817,Atlantic Forest
+M29455,REQUERIMENTO DE LAVRA,Mining (requested),65.5710385,Atlantic Forest
+M29467,REQUERIMENTO DE LAVRA,Mining (requested),9.4196595,Atlantic Forest
+M29477,REQUERIMENTO DE LAVRA,Mining (requested),11.315793,Atlantic Forest
+M29487,REQUERIMENTO DE LAVRA,Mining (requested),3.137305,Atlantic Forest
+M29875,REQUERIMENTO DE LAVRA,Mining (requested),12.665126,Atlantic Forest
+M29917,REQUERIMENTO DE LAVRA,Mining (requested),4.8809075,Atlantic Forest
+M29944,REQUERIMENTO DE LAVRA,Mining (requested),25.687843,Caatinga
+M30201,REQUERIMENTO DE LAVRA,Mining (requested),7.576466,Atlantic Forest
+M30234,REQUERIMENTO DE LAVRA,Mining (requested),20.6267955,Atlantic Forest
+M30277,REQUERIMENTO DE LAVRA,Mining (requested),3.0284045,Caatinga
+M30379,REQUERIMENTO DE LAVRA,Mining (requested),0.5377875,Atlantic Forest
+M30494,REQUERIMENTO DE LAVRA,Mining (requested),1.8239505,Caatinga
+M30497,REQUERIMENTO DE LAVRA,Mining (requested),3.35136,Caatinga
+M30505,REQUERIMENTO DE LAVRA,Mining (requested),12.328419,Caatinga
+M30995,REQUERIMENTO DE LAVRA,Mining (requested),1.339404,Caatinga
+M31028,REQUERIMENTO DE LAVRA,Mining (requested),1.641521,Caatinga
+M31460,REQUERIMENTO DE LAVRA,Mining (requested),0.000263,Atlantic Forest
+M31606,REQUERIMENTO DE LAVRA,Mining (requested),10.307393,Caatinga
+M380,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.458005,Amazon
+M1405,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.49061,Amazon
+M1787,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),34.265333,Amazon
+M2562,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.899805,Cerrado
+M5329,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.2935925,Atlantic Forest
+M6132,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),3.2436975,Cerrado
+M6462,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.2520275,Atlantic Forest
+M7051,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.370642,Cerrado
+M7118,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),84.509092,Cerrado
+M7468,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.1014875,Cerrado
+M7512,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.892684,Cerrado
+M7518,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),11.4677405,Caatinga
+M7541,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.060476,Cerrado
+M7554,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),5.9270355,Caatinga
+M7645,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),61.619807,Caatinga
+M7656,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),2.0955535,Atlantic Forest
+M7690,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.5130645,Atlantic Forest
+M7715,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.663424,Atlantic Forest
+M7797,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),5.1863575,Atlantic Forest
+M7811,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),2.3306675,Caatinga
+M7832,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.427925,Atlantic Forest
+M7873,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.9627365,Caatinga
+M7889,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.797506,Atlantic Forest
+M7906,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.818226,Atlantic Forest
+M7952,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.7290165,Atlantic Forest
+M8002,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),1.9437765,Atlantic Forest
+M8014,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),11.243825,Atlantic Forest
+M8088,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.2050955,Caatinga
+M8217,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.498403,Atlantic Forest
+M8342,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),20.813658,Caatinga
+M8354,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.972461,Atlantic Forest
+M8959,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.983633,Caatinga
+M9059,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),9.8204715,Caatinga
+M27485,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.255544,Atlantic Forest
+M29052,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.854393,Caatinga
+M30277,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.4736145,Caatinga
+M30596,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.471676,Caatinga
+M31054,REQUERIMENTO DE LAVRA GARIMPEIRA,Mining (requested),0.133266,Caatinga
+M2562,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.3381735,Cerrado
+M5294,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.4589215,Atlantic Forest
+M5329,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),3.184951,Atlantic Forest
+M5337,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.660476,Atlantic Forest
+M5416,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.2426005,Atlantic Forest
+M5459,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.0035605,Atlantic Forest
+M6132,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.579487,Cerrado
+M6462,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),9.651016,Atlantic Forest
+M6483,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.0504065,Atlantic Forest
+M6549,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.487723,Cerrado
+M6650,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.046951,Atlantic Forest
+M6704,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),11.004174,Atlantic Forest
+M7118,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),10.9804885,Cerrado
+M7405,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.5074025,Atlantic Forest
+M7409,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.831539,Atlantic Forest
+M7468,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.332871,Cerrado
+M7518,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.499536,Caatinga
+M7656,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),2.388441,Atlantic Forest
+M7690,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.1725485,Atlantic Forest
+M7715,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.990651,Atlantic Forest
+M7797,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.879219,Atlantic Forest
+M7832,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.593854,Atlantic Forest
+M7873,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.510556,Caatinga
+M7906,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.42244,Atlantic Forest
+M8002,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.099559,Atlantic Forest
+M8014,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),1.0627135,Atlantic Forest
+M8067,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.0011725,Caatinga
+M8181,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.031321,Atlantic Forest
+M8354,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.603937,Atlantic Forest
+M8932,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.618215,Caatinga
+M26106,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.5723515,Atlantic Forest
+M26348,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.672814,Atlantic Forest
+M26529,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.047067,Atlantic Forest
+M27485,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.298464,Atlantic Forest
+M29156,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.072923,Atlantic Forest
+M30277,REQUERIMENTO DE LICENCIAMENTO,Mining (requested),0.3659325,Caatinga
+M1,REQUERIMENTO DE PESQUISA,Mineral exploration,49.780806,Amazon
+M380,REQUERIMENTO DE PESQUISA,Mineral exploration,221.4695845,Amazon
+M1397,REQUERIMENTO DE PESQUISA,Mineral exploration,86.1755,Amazon
+M1405,REQUERIMENTO DE PESQUISA,Mineral exploration,629.2344035,Amazon
+M1787,REQUERIMENTO DE PESQUISA,Mineral exploration,187.3347025,Amazon
+M2467,REQUERIMENTO DE PESQUISA,Mineral exploration,59.0923355,Pantanal
+M2562,REQUERIMENTO DE PESQUISA,Mineral exploration,190.3834365,Cerrado
+M5294,REQUERIMENTO DE PESQUISA,Mineral exploration,1.584699,Atlantic Forest
+M5329,REQUERIMENTO DE PESQUISA,Mineral exploration,265.020318,Atlantic Forest
+M5337,REQUERIMENTO DE PESQUISA,Mineral exploration,1.6207715,Atlantic Forest
+M5416,REQUERIMENTO DE PESQUISA,Mineral exploration,2.245217,Atlantic Forest
+M5459,REQUERIMENTO DE PESQUISA,Mineral exploration,0.4079195,Atlantic Forest
+M6132,REQUERIMENTO DE PESQUISA,Mineral exploration,77.698408,Cerrado
+M6327,REQUERIMENTO DE PESQUISA,Mineral exploration,2.7388055,Atlantic Forest
+M6356,REQUERIMENTO DE PESQUISA,Mineral exploration,7.5003045,Cerrado
+M6383,REQUERIMENTO DE PESQUISA,Mineral exploration,51.222774,Atlantic Forest
+M6462,REQUERIMENTO DE PESQUISA,Mineral exploration,326.890365,Atlantic Forest
+M6477,REQUERIMENTO DE PESQUISA,Mineral exploration,2.6692255,Atlantic Forest
+M6483,REQUERIMENTO DE PESQUISA,Mineral exploration,0.2373415,Atlantic Forest
+M6527,REQUERIMENTO DE PESQUISA,Mineral exploration,0.075106,Atlantic Forest
+M6549,REQUERIMENTO DE PESQUISA,Mineral exploration,34.2761995,Cerrado
+M6562,REQUERIMENTO DE PESQUISA,Mineral exploration,0.002466,Cerrado
+M6671,REQUERIMENTO DE PESQUISA,Mineral exploration,0.479777,Atlantic Forest
+M6704,REQUERIMENTO DE PESQUISA,Mineral exploration,332.1668795,Atlantic Forest
+M7034,REQUERIMENTO DE PESQUISA,Mineral exploration,23.5681325,Cerrado
+M7051,REQUERIMENTO DE PESQUISA,Mineral exploration,68.1996155,Cerrado
+M7118,REQUERIMENTO DE PESQUISA,Mineral exploration,2069.5531435,Cerrado
+M7134,REQUERIMENTO DE PESQUISA,Mineral exploration,9.8827045,Cerrado
+M7314,REQUERIMENTO DE PESQUISA,Mineral exploration,20.7088345,Atlantic Forest
+M7405,REQUERIMENTO DE PESQUISA,Mineral exploration,0.0611835,Atlantic Forest
+M7409,REQUERIMENTO DE PESQUISA,Mineral exploration,61.923684,Atlantic Forest
+M7468,REQUERIMENTO DE PESQUISA,Mineral exploration,78.347599,Cerrado
+M7475,REQUERIMENTO DE PESQUISA,Mineral exploration,33.4983725,Caatinga
+M7494,REQUERIMENTO DE PESQUISA,Mineral exploration,1.4014905,Cerrado
+M7512,REQUERIMENTO DE PESQUISA,Mineral exploration,12.685545,Cerrado
+M7518,REQUERIMENTO DE PESQUISA,Mineral exploration,155.8852535,Caatinga
+M7541,REQUERIMENTO DE PESQUISA,Mineral exploration,167.3681175,Cerrado
+M7554,REQUERIMENTO DE PESQUISA,Mineral exploration,4.17807,Caatinga
+M7610,REQUERIMENTO DE PESQUISA,Mineral exploration,0.223606,Caatinga
+M7645,REQUERIMENTO DE PESQUISA,Mineral exploration,112.9371615,Caatinga
+M7656,REQUERIMENTO DE PESQUISA,Mineral exploration,86.1776255,Atlantic Forest
+M7690,REQUERIMENTO DE PESQUISA,Mineral exploration,4.1132525,Atlantic Forest
+M7715,REQUERIMENTO DE PESQUISA,Mineral exploration,20.447038,Atlantic Forest
+M7797,REQUERIMENTO DE PESQUISA,Mineral exploration,62.0731285,Atlantic Forest
+M7811,REQUERIMENTO DE PESQUISA,Mineral exploration,26.4667385,Caatinga
+M7816,REQUERIMENTO DE PESQUISA,Mineral exploration,2.8482435,Atlantic Forest
+M7832,REQUERIMENTO DE PESQUISA,Mineral exploration,24.3982775,Atlantic Forest
+M7849,REQUERIMENTO DE PESQUISA,Mineral exploration,13.3463035,Atlantic Forest
+M7873,REQUERIMENTO DE PESQUISA,Mineral exploration,22.5406645,Caatinga
+M7889,REQUERIMENTO DE PESQUISA,Mineral exploration,33.265556,Atlantic Forest
+M7906,REQUERIMENTO DE PESQUISA,Mineral exploration,231.654261,Atlantic Forest
+M7939,REQUERIMENTO DE PESQUISA,Mineral exploration,33.29485,Atlantic Forest
+M7952,REQUERIMENTO DE PESQUISA,Mineral exploration,30.4438025,Atlantic Forest
+M7990,REQUERIMENTO DE PESQUISA,Mineral exploration,0.05799,Atlantic Forest
+M8002,REQUERIMENTO DE PESQUISA,Mineral exploration,67.1674965,Atlantic Forest
+M8014,REQUERIMENTO DE PESQUISA,Mineral exploration,456.085865,Atlantic Forest
+M8088,REQUERIMENTO DE PESQUISA,Mineral exploration,1.1087445,Caatinga
+M8217,REQUERIMENTO DE PESQUISA,Mineral exploration,0.003317,Atlantic Forest
+M8342,REQUERIMENTO DE PESQUISA,Mineral exploration,44.440813,Caatinga
+M8354,REQUERIMENTO DE PESQUISA,Mineral exploration,15.783431,Atlantic Forest
+M8695,REQUERIMENTO DE PESQUISA,Mineral exploration,14.1770055,Atlantic Forest
+M8822,REQUERIMENTO DE PESQUISA,Mineral exploration,20.148686,Caatinga
+M8840,REQUERIMENTO DE PESQUISA,Mineral exploration,1.0295185,Caatinga
+M8844,REQUERIMENTO DE PESQUISA,Mineral exploration,0.037212,Caatinga
+M8932,REQUERIMENTO DE PESQUISA,Mineral exploration,44.0061345,Caatinga
+M8936,REQUERIMENTO DE PESQUISA,Mineral exploration,8.661636,Caatinga
+M8959,REQUERIMENTO DE PESQUISA,Mineral exploration,90.8359865,Caatinga
+M8978,REQUERIMENTO DE PESQUISA,Mineral exploration,10.77131,Caatinga
+M9059,REQUERIMENTO DE PESQUISA,Mineral exploration,31.4573345,Caatinga
+M13981,REQUERIMENTO DE PESQUISA,Mineral exploration,113.562014,Amazon
+M14505,REQUERIMENTO DE PESQUISA,Mineral exploration,1.323441,Amazon
+M14616,REQUERIMENTO DE PESQUISA,Mineral exploration,110.0499615,Amazon
+M14747,REQUERIMENTO DE PESQUISA,Mineral exploration,81.145492,Amazon
+M15169,REQUERIMENTO DE PESQUISA,Mineral exploration,32.339088,Amazon
+M15369,REQUERIMENTO DE PESQUISA,Mineral exploration,152.1833035,Amazon
+M15594,REQUERIMENTO DE PESQUISA,Mineral exploration,114.481367,Amazon
+M25134,REQUERIMENTO DE PESQUISA,Mineral exploration,0.3513935,Atlantic Forest
+M25145,REQUERIMENTO DE PESQUISA,Mineral exploration,0.2204435,Atlantic Forest
+M25685,REQUERIMENTO DE PESQUISA,Mineral exploration,0.523617,Atlantic Forest
+M26106,REQUERIMENTO DE PESQUISA,Mineral exploration,22.045039,Atlantic Forest
+M26348,REQUERIMENTO DE PESQUISA,Mineral exploration,2.3436065,Atlantic Forest
+M26529,REQUERIMENTO DE PESQUISA,Mineral exploration,0.0900485,Atlantic Forest
+M26984,REQUERIMENTO DE PESQUISA,Mineral exploration,47.921144,Atlantic Forest
+M27364,REQUERIMENTO DE PESQUISA,Mineral exploration,2.112939,Cerrado
+M27485,REQUERIMENTO DE PESQUISA,Mineral exploration,0.601942,Atlantic Forest
+M28388,REQUERIMENTO DE PESQUISA,Mineral exploration,0.12569,Cerrado
+M28394,REQUERIMENTO DE PESQUISA,Mineral exploration,0.1257575,Cerrado
+M28401,REQUERIMENTO DE PESQUISA,Mineral exploration,46.328213,Caatinga
+M28413,REQUERIMENTO DE PESQUISA,Mineral exploration,0.977721,Cerrado
+M28415,REQUERIMENTO DE PESQUISA,Mineral exploration,0.5612535,Cerrado
+M28884,REQUERIMENTO DE PESQUISA,Mineral exploration,35.563202,Atlantic Forest
+M29059,REQUERIMENTO DE PESQUISA,Mineral exploration,3.856141,Atlantic Forest
+M29071,REQUERIMENTO DE PESQUISA,Mineral exploration,60.950309,Atlantic Forest
+M29077,REQUERIMENTO DE PESQUISA,Mineral exploration,11.325198,Atlantic Forest
+M29156,REQUERIMENTO DE PESQUISA,Mineral exploration,15.675632,Atlantic Forest
+M29159,REQUERIMENTO DE PESQUISA,Mineral exploration,0.3416155,Atlantic Forest
+M29199,REQUERIMENTO DE PESQUISA,Mineral exploration,0.047525,Atlantic Forest
+M29297,REQUERIMENTO DE PESQUISA,Mineral exploration,5.070541,Atlantic Forest
+M29339,REQUERIMENTO DE PESQUISA,Mineral exploration,0.002061,Atlantic Forest
+M29455,REQUERIMENTO DE PESQUISA,Mineral exploration,3.097019,Atlantic Forest
+M29875,REQUERIMENTO DE PESQUISA,Mineral exploration,12.1993395,Atlantic Forest
+M29917,REQUERIMENTO DE PESQUISA,Mineral exploration,1.9580075,Atlantic Forest
+M29944,REQUERIMENTO DE PESQUISA,Mineral exploration,3.9631205,Caatinga
+M30092,REQUERIMENTO DE PESQUISA,Mineral exploration,20.0049145,Caatinga
+M30201,REQUERIMENTO DE PESQUISA,Mineral exploration,72.633216,Atlantic Forest
+M30203,REQUERIMENTO DE PESQUISA,Mineral exploration,81.677333,Caatinga
+M30234,REQUERIMENTO DE PESQUISA,Mineral exploration,28.510702,Atlantic Forest
+M30277,REQUERIMENTO DE PESQUISA,Mineral exploration,10.1885,Caatinga
+M30378,REQUERIMENTO DE PESQUISA,Mineral exploration,0.7084285,Caatinga
+M30409,REQUERIMENTO DE PESQUISA,Mineral exploration,3.6586965,Atlantic Forest
+M30417,REQUERIMENTO DE PESQUISA,Mineral exploration,28.829521,Atlantic Forest
+M30419,REQUERIMENTO DE PESQUISA,Mineral exploration,11.328966,Atlantic Forest
+M30428,REQUERIMENTO DE PESQUISA,Mineral exploration,3.2519255,Atlantic Forest
+M30437,REQUERIMENTO DE PESQUISA,Mineral exploration,2.8845515,Caatinga
+M30446,REQUERIMENTO DE PESQUISA,Mineral exploration,19.824492,Caatinga
+M30481,REQUERIMENTO DE PESQUISA,Mineral exploration,2.1760265,Caatinga
+M30494,REQUERIMENTO DE PESQUISA,Mineral exploration,7.42739,Caatinga
+M30497,REQUERIMENTO DE PESQUISA,Mineral exploration,40.018303,Caatinga
+M30505,REQUERIMENTO DE PESQUISA,Mineral exploration,127.7575875,Caatinga
+M30542,REQUERIMENTO DE PESQUISA,Mineral exploration,3.83634,Caatinga
+M30564,REQUERIMENTO DE PESQUISA,Mineral exploration,0.6279455,Caatinga
+M30578,REQUERIMENTO DE PESQUISA,Mineral exploration,0.888601,Caatinga
+M30624,REQUERIMENTO DE PESQUISA,Mineral exploration,8.7809995,Caatinga
+M30629,REQUERIMENTO DE PESQUISA,Mineral exploration,9.596749,Caatinga
+M30794,REQUERIMENTO DE PESQUISA,Mineral exploration,7.100711,Caatinga
+M30965,REQUERIMENTO DE PESQUISA,Mineral exploration,0.964158,Caatinga
+M31148,REQUERIMENTO DE PESQUISA,Mineral exploration,4.34497,Caatinga
+M31606,REQUERIMENTO DE PESQUISA,Mineral exploration,45.02931,Caatinga
+M2455,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.019666,Pantanal
+M2562,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.0022425,Cerrado
+M5294,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.3909695,Atlantic Forest
+M5329,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.3773445,Atlantic Forest
+M5337,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.048101,Atlantic Forest
+M6132,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.258927,Cerrado
+M6356,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.0420625,Cerrado
+M6383,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.04677,Atlantic Forest
+M6462,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.3684135,Atlantic Forest
+M6549,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.05038,Cerrado
+M6704,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.146951,Atlantic Forest
+M7118,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.580599,Cerrado
+M7409,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.0362885,Atlantic Forest
+M7468,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.1333145,Cerrado
+M7656,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.040927,Atlantic Forest
+M7715,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.02208,Atlantic Forest
+M7797,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.013528,Atlantic Forest
+M7990,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.06614,Atlantic Forest
+M8014,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.140845,Atlantic Forest
+M26348,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.1771705,Atlantic Forest
+M27485,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.0500105,Atlantic Forest
+M31326,REQUERIMENTO DE REGISTRO DE EXTRACAO,Mining (requested),0.0492145,Caatinga

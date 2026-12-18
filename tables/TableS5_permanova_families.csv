@@ -1,0 +1,14 @@
+﻿test,term,Df,SumOfSqs,R2,F,p
+sequential: stratum then biome,stratum,2,9.7497,0.1747,77.8426,0.001
+sequential: stratum then biome,biome,4,12.8008,0.2294,51.1016,0.001
+sequential: stratum then biome,Residual,531,33.2535,0.5959,,
+sequential: stratum then biome,Total,537,55.804,1.0,,
+sequential: biome then stratum,biome,4,15.0613,0.2699,60.1256,0.001
+sequential: biome then stratum,stratum,2,7.4892,0.1342,59.7946,0.001
+sequential: biome then stratum,Residual,531,33.2535,0.5959,,
+sequential: biome then stratum,Total,537,55.804,1.0,,
+marginal,stratum,2,7.4892,0.1342,59.7946,0.001
+marginal,biome,4,12.8008,0.2294,51.1016,0.001
+marginal,Residual,531,33.2535,0.5959,,
+marginal,Total,537,55.804,1.0,,
+betadisper (dispersion among strata),stratum,2,0.1275,,5.5956,0.003

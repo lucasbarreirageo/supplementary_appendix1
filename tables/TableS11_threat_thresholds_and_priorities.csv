@@ -1,0 +1,7 @@
+﻿threat,site_variable,threshold_q75,rule,n_critical,n_critical_lowland,jaccard_with_main
+Land conversion,converted_frac_2025,,,,,
+Mining titles,mining_title_pct,9.972680977028759,,,,
+Fire,burned_ever_pct_circle,18.040162631536113,,,,
+Landslides,landslide_high_pct,56.89677671930054,,,,
+,,,land conversion only (main),58.0,43.0,1.0
+,,,"any threat (land conversion, mining, fire, landslides)",103.0,76.0,0.5631067961165048

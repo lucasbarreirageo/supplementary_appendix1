@@ -1,0 +1,25 @@
+﻿item,n
+names in the Brazilian sites,9113
+resolved in Flora e Funga do Brasil (FFB),8873
+"resolved through World Flora Online, then FFB",42
+not resolved in FFB nor through WFO,198
+synonym → accepted name,820
+spelling corrected,29
+removed: not in Flora e Funga do Brasil (nor through WFO),198
+removed: origin unknown in FFB,116
+removed: accepted name not in Flora e Funga do Brasil,27
+removed: not native (exotic),21
+names kept (native to Brazil),8751
+native species used in the analyses,8497
+FFB version,393.434
+WFO backbone downloaded on,"TNRS API (WFO), queried 2026-12-16"
+phylogeny: species of the Brazilian sites given to V.PhyloMaker2,8497
+"phylogeny: of these, in the tree of the Brazilian sites (used for PE)",8491
+"phylogeny: of these, already in GBOTB.extended.WP",2250
+"phylogeny: of these, attached to their genus or family (scenario S3)",6241
+phylogeny: not placed (no genus or family in the mega-tree),6
+"phylogeny: species of the mountain sites (tree used for PD, MPD, MNTD)",5039
+"phylogeny: of these, already in GBOTB.extended.WP",1531
+"phylogeny: of these, attached (scenario S3)",3508
+phylogeny: genera in the mountain tree,825
+phylogeny: families in the mountain tree,127

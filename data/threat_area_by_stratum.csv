@@ -1,0 +1,925 @@
+﻿unit,layer,belt_i,km2,altitude_stratum,biome
+M2467,mining_exploit,1,167.7441055325597,"Lowland < 1,000 m",Pantanal
+M2467,mining_exploit,2,0.4108751313476561,"Transitional mid-elevation 1,000–1,500 m",Pantanal
+M25134,mining_exploit,1,0.2694163348805147,"Lowland < 1,000 m",Atlantic Forest
+M25145,mining_exploit,1,0.2570989292930454,"Lowland < 1,000 m",Atlantic Forest
+M2562,mining_exploit,1,23.33762425266539,"Lowland < 1,000 m",Cerrado
+M25685,mining_exploit,1,0.0247848577493106,"Lowland < 1,000 m",Atlantic Forest
+M26106,mining_exploit,1,3.661487356378288,"Lowland < 1,000 m",Atlantic Forest
+M26106,mining_exploit,2,3.28654238330269,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26197,mining_exploit,1,0.0583991138020833,"Lowland < 1,000 m",Cerrado
+M26348,mining_exploit,1,8.329579661879528,"Lowland < 1,000 m",Atlantic Forest
+M26348,mining_exploit,2,4.001060473669195,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26529,mining_exploit,1,1.326459825903801,"Lowland < 1,000 m",Atlantic Forest
+M26984,mining_exploit,1,0.1219267113855698,"Lowland < 1,000 m",Atlantic Forest
+M26984,mining_exploit,2,0.3040700326325061,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M28884,mining_exploit,1,7.701724578793258,"Lowland < 1,000 m",Atlantic Forest
+M29071,mining_exploit,1,3.268573063712082,"Lowland < 1,000 m",Atlantic Forest
+M29077,mining_exploit,1,2.560453372784543,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_exploit,1,53.27363054794161,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_exploit,2,0.0093816217026654,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29199,mining_exploit,1,0.0280387639322916,"Lowland < 1,000 m",Atlantic Forest
+M29239,mining_exploit,2,0.1392321603611366,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29297,mining_exploit,1,0.4945016630801929,"Lowland < 1,000 m",Atlantic Forest
+M29395,mining_exploit,1,0.4365213949027269,"Lowland < 1,000 m",Atlantic Forest
+M29455,mining_exploit,1,36.82844581885806,"Lowland < 1,000 m",Atlantic Forest
+M29477,mining_exploit,1,0.5069499530905331,"Lowland < 1,000 m",Atlantic Forest
+M29487,mining_exploit,1,2.347368217095586,"Lowland < 1,000 m",Atlantic Forest
+M29875,mining_exploit,1,4.989057294263171,"Lowland < 1,000 m",Atlantic Forest
+M29944,mining_exploit,1,48.73146715797395,"Lowland < 1,000 m",Caatinga
+M29944,mining_exploit,2,0.0772198309742647,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M30201,mining_exploit,1,0.4943518295094211,"Lowland < 1,000 m",Atlantic Forest
+M30234,mining_exploit,1,0.4922376340896905,"Lowland < 1,000 m",Atlantic Forest
+M30277,mining_exploit,1,4.850555853596044,"Lowland < 1,000 m",Caatinga
+M30295,mining_exploit,1,0.0581602025926777,"Lowland < 1,000 m",Caatinga
+M30494,mining_exploit,1,0.7242950394416365,"Lowland < 1,000 m",Caatinga
+M30497,mining_exploit,1,0.571169111875766,"Lowland < 1,000 m",Caatinga
+M30505,mining_exploit,1,21.6675236913638,"Lowland < 1,000 m",Caatinga
+M30542,mining_exploit,1,3.707095128218838,"Lowland < 1,000 m",Caatinga
+M30596,mining_exploit,1,0.2850844368010877,"Lowland < 1,000 m",Caatinga
+M30600,mining_exploit,1,0.0985493207950367,"Lowland < 1,000 m",Caatinga
+M30995,mining_exploit,1,0.9710499416321992,"Lowland < 1,000 m",Caatinga
+M31028,mining_exploit,1,1.513539989815025,"Lowland < 1,000 m",Caatinga
+M31043,mining_exploit,1,2.237106667865356,"Lowland < 1,000 m",Caatinga
+M5294,mining_exploit,1,4.70654246664752,"Lowland < 1,000 m",Atlantic Forest
+M5294,mining_exploit,2,0.0068090043102787,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,mining_exploit,1,57.61757760837163,"Lowland < 1,000 m",Atlantic Forest
+M5329,mining_exploit,2,9.658915026752044,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5337,mining_exploit,1,3.341584377136946,"Lowland < 1,000 m",Atlantic Forest
+M5416,mining_exploit,1,2.524698328373932,"Lowland < 1,000 m",Atlantic Forest
+M6132,mining_exploit,1,3.472117035950903,"Lowland < 1,000 m",Cerrado
+M6132,mining_exploit,2,11.35315258988593,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6327,mining_exploit,1,3.003841835989201,"Lowland < 1,000 m",Atlantic Forest
+M6356,mining_exploit,1,3.399981341002221,"Lowland < 1,000 m",Cerrado
+M6356,mining_exploit,2,1.930826998617493,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6383,mining_exploit,1,1.692477370109528,"Lowland < 1,000 m",Atlantic Forest
+M6383,mining_exploit,2,115.3491972734512,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6383,mining_exploit,3,14.57887461844365,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6462,mining_exploit,1,75.78040161821198,"Lowland < 1,000 m",Atlantic Forest
+M6462,mining_exploit,2,62.33856827757347,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6462,mining_exploit,3,54.02038366938974,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6477,mining_exploit,1,2.192846038961014,"Lowland < 1,000 m",Atlantic Forest
+M6483,mining_exploit,1,0.2815153334692861,"Lowland < 1,000 m",Atlantic Forest
+M6502,mining_exploit,1,3.745852292589623,"Lowland < 1,000 m",Cerrado
+M6502,mining_exploit,2,0.6665826184397983,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6527,mining_exploit,1,0.087286555602788,"Lowland < 1,000 m",Atlantic Forest
+M6549,mining_exploit,1,3.794175828653499,"Lowland < 1,000 m",Cerrado
+M6549,mining_exploit,2,9.157031910546904,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6554,mining_exploit,1,1.214755933300779,"Lowland < 1,000 m",Atlantic Forest
+M6704,mining_exploit,1,57.34077668633,"Lowland < 1,000 m",Atlantic Forest
+M6704,mining_exploit,2,5.271199229407935,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,mining_exploit,3,0.0042986972656249,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7051,mining_exploit,1,120.3070506290689,"Lowland < 1,000 m",Cerrado
+M7051,mining_exploit,2,627.0466500980766,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_exploit,1,566.6160185259153,"Lowland < 1,000 m",Cerrado
+M7118,mining_exploit,2,834.0252825640977,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_exploit,3,13.87582615105699,"High-altitude ≥ 1,500 m",Cerrado
+M7134,mining_exploit,1,1.038721891316254,"Lowland < 1,000 m",Cerrado
+M7314,mining_exploit,1,11.44929925658124,"Lowland < 1,000 m",Atlantic Forest
+M7405,mining_exploit,1,7.295570885661753,"Lowland < 1,000 m",Atlantic Forest
+M7409,mining_exploit,1,6.870745014236749,"Lowland < 1,000 m",Atlantic Forest
+M7468,mining_exploit,1,12.90643383998544,"Lowland < 1,000 m",Cerrado
+M7468,mining_exploit,2,3.593197607090608,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7475,mining_exploit,1,0.0772857638231464,"Lowland < 1,000 m",Caatinga
+M7491,mining_exploit,1,13.52048054145032,"Lowland < 1,000 m",Atlantic Forest
+M7512,mining_exploit,1,1.741819905321308,"Lowland < 1,000 m",Cerrado
+M7518,mining_exploit,1,64.89443729812706,"Lowland < 1,000 m",Caatinga
+M7518,mining_exploit,2,22.32736163349613,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7541,mining_exploit,1,45.00740501394191,"Lowland < 1,000 m",Cerrado
+M7541,mining_exploit,2,31.65422490445956,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7541,mining_exploit,3,0.5754516137695312,"High-altitude ≥ 1,500 m",Cerrado
+M7554,mining_exploit,1,22.41183277124306,"Lowland < 1,000 m",Caatinga
+M7554,mining_exploit,2,5.516036988361654,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,mining_exploit,1,58.13822786437076,"Lowland < 1,000 m",Caatinga
+M7645,mining_exploit,2,30.22772782949587,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7656,mining_exploit,1,51.13193190442875,"Lowland < 1,000 m",Atlantic Forest
+M7656,mining_exploit,2,23.03479815430446,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7690,mining_exploit,1,0.3207173682904412,"Lowland < 1,000 m",Atlantic Forest
+M7690,mining_exploit,2,0.3265641207050396,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7715,mining_exploit,1,49.59336531256134,"Lowland < 1,000 m",Atlantic Forest
+M7715,mining_exploit,2,0.5358010874406404,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7751,mining_exploit,1,0.1424590174823835,"Lowland < 1,000 m",Caatinga
+M7797,mining_exploit,1,41.49680656157894,"Lowland < 1,000 m",Atlantic Forest
+M7811,mining_exploit,1,2.345244825850191,"Lowland < 1,000 m",Caatinga
+M7816,mining_exploit,1,2.23735916283701,"Lowland < 1,000 m",Atlantic Forest
+M7816,mining_exploit,2,0.1817979408624387,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7832,mining_exploit,1,8.175047249957842,"Lowland < 1,000 m",Atlantic Forest
+M7832,mining_exploit,2,0.5748687821403952,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7846,mining_exploit,1,2.318089161536841,"Lowland < 1,000 m",Atlantic Forest
+M7846,mining_exploit,2,0.1139166395105698,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,mining_exploit,1,4.647507708494173,"Lowland < 1,000 m",Atlantic Forest
+M7849,mining_exploit,2,2.406685726112508,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7873,mining_exploit,1,0.3004199502278646,"Lowland < 1,000 m",Caatinga
+M7873,mining_exploit,2,0.5132833093424483,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7889,mining_exploit,1,38.04956955740646,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_exploit,1,381.9888558302287,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_exploit,2,32.23476989159189,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7906,mining_exploit,3,0.0528818042509191,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7990,mining_exploit,1,13.76163251925174,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_exploit,1,364.9807239283991,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_exploit,2,0.0458643896484375,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8014,mining_exploit,1,35.76309405921417,"Lowland < 1,000 m",Atlantic Forest
+M8014,mining_exploit,2,0.0175691756376378,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8067,mining_exploit,1,1.726324669385723,"Lowland < 1,000 m",Caatinga
+M8181,mining_exploit,1,9.921793713327189,"Lowland < 1,000 m",Atlantic Forest
+M8342,mining_exploit,1,133.2770640121551,"Lowland < 1,000 m",Caatinga
+M8342,mining_exploit,2,14.92087583831569,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8354,mining_exploit,1,8.573663174272411,"Lowland < 1,000 m",Atlantic Forest
+M8822,mining_exploit,1,0.7171435096181823,"Lowland < 1,000 m",Caatinga
+M8932,mining_exploit,1,8.421763741260722,"Lowland < 1,000 m",Caatinga
+M8936,mining_exploit,1,0.4879791025696999,"Lowland < 1,000 m",Caatinga
+M8959,mining_exploit,1,0.1828304113147211,"Lowland < 1,000 m",Caatinga
+M9059,mining_exploit,1,15.58325661068858,"Lowland < 1,000 m",Caatinga
+M1405,mining_requested,1,10.49603880187264,"Lowland < 1,000 m",Amazon
+M1787,mining_requested,1,33.99504028793849,"Lowland < 1,000 m",Amazon
+M1787,mining_requested,2,0.1308759698280484,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M2455,mining_requested,1,0.0087419108455882,"Lowland < 1,000 m",Pantanal
+M2467,mining_requested,1,45.84410243393181,"Lowland < 1,000 m",Pantanal
+M25134,mining_requested,1,1.242581721112899,"Lowland < 1,000 m",Atlantic Forest
+M25145,mining_requested,1,6.073019732969527,"Lowland < 1,000 m",Atlantic Forest
+M25178,mining_requested,1,0.019132696484375,"Lowland < 1,000 m",Atlantic Forest
+M2562,mining_requested,1,68.07527916978394,"Lowland < 1,000 m",Cerrado
+M26106,mining_requested,1,7.441239946874977,"Lowland < 1,000 m",Atlantic Forest
+M26106,mining_requested,2,20.40942704137743,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26106,mining_requested,3,0.4236064074601716,"High-altitude ≥ 1,500 m",Atlantic Forest
+M26197,mining_requested,1,0.4753851248123468,"Lowland < 1,000 m",Cerrado
+M26348,mining_requested,1,5.866632320978897,"Lowland < 1,000 m",Atlantic Forest
+M26348,mining_requested,2,6.278024687668532,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26529,mining_requested,1,2.979904350823367,"Lowland < 1,000 m",Atlantic Forest
+M26529,mining_requested,2,0.8115881674364286,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26984,mining_requested,1,2.749845003345208,"Lowland < 1,000 m",Atlantic Forest
+M26984,mining_requested,2,9.027766440739894,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M27485,mining_requested,1,0.0924361211894914,"Lowland < 1,000 m",Atlantic Forest
+M27485,mining_requested,2,4.966270731795723,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M28365,mining_requested,1,0.147186990657552,"Lowland < 1,000 m",Cerrado
+M28388,mining_requested,1,0.3211619599513632,"Lowland < 1,000 m",Cerrado
+M28388,mining_requested,2,0.3148374700329351,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M28401,mining_requested,1,7.391414966132439,"Lowland < 1,000 m",Caatinga
+M28884,mining_requested,1,13.25158985038294,"Lowland < 1,000 m",Atlantic Forest
+M29052,mining_requested,2,0.8427937698720883,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29059,mining_requested,1,5.604602145913751,"Lowland < 1,000 m",Atlantic Forest
+M29071,mining_requested,1,18.37443795647417,"Lowland < 1,000 m",Atlantic Forest
+M29077,mining_requested,1,13.15509599939488,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_requested,1,175.5765538773138,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_requested,2,0.4140339445523132,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29159,mining_requested,1,5.013498174756829,"Lowland < 1,000 m",Atlantic Forest
+M29199,mining_requested,1,6.517939130179591,"Lowland < 1,000 m",Atlantic Forest
+M29239,mining_requested,1,0.3600930308861825,"Lowland < 1,000 m",Caatinga
+M29339,mining_requested,1,0.3123479029947917,"Lowland < 1,000 m",Atlantic Forest
+M29417,mining_requested,1,7.691479753517541,"Lowland < 1,000 m",Atlantic Forest
+M29420,mining_requested,1,11.64493144762941,"Lowland < 1,000 m",Atlantic Forest
+M29424,mining_requested,1,19.60133276643113,"Lowland < 1,000 m",Atlantic Forest
+M29455,mining_requested,1,69.38321301563423,"Lowland < 1,000 m",Atlantic Forest
+M29467,mining_requested,1,9.233020035707764,"Lowland < 1,000 m",Atlantic Forest
+M29477,mining_requested,1,11.02026550053236,"Lowland < 1,000 m",Atlantic Forest
+M29487,mining_requested,1,3.071551037134267,"Lowland < 1,000 m",Atlantic Forest
+M29875,mining_requested,1,12.36780927514943,"Lowland < 1,000 m",Atlantic Forest
+M29917,mining_requested,1,14.8044332939894,"Lowland < 1,000 m",Atlantic Forest
+M29917,mining_requested,2,0.152472171595435,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29944,mining_requested,1,30.30667436420418,"Lowland < 1,000 m",Caatinga
+M30201,mining_requested,1,7.326475655526191,"Lowland < 1,000 m",Atlantic Forest
+M30203,mining_requested,1,7.224794039200334,"Lowland < 1,000 m",Caatinga
+M30234,mining_requested,1,20.00398114800866,"Lowland < 1,000 m",Atlantic Forest
+M30277,mining_requested,1,3.572316889108466,"Lowland < 1,000 m",Caatinga
+M30379,mining_requested,1,0.540441234217984,"Lowland < 1,000 m",Atlantic Forest
+M30494,mining_requested,1,1.752813975367647,"Lowland < 1,000 m",Caatinga
+M30497,mining_requested,1,3.256133010740274,"Lowland < 1,000 m",Caatinga
+M30505,mining_requested,1,29.0107819023668,"Lowland < 1,000 m",Caatinga
+M30578,mining_requested,1,4.693695388597197,"Lowland < 1,000 m",Caatinga
+M30596,mining_requested,1,0.4597348335037532,"Lowland < 1,000 m",Caatinga
+M30697,mining_requested,1,2.558761880710017,"Lowland < 1,000 m",Caatinga
+M30745,mining_requested,1,1.076844832500382,"Lowland < 1,000 m",Caatinga
+M30795,mining_requested,1,0.7222771285788142,"Lowland < 1,000 m",Caatinga
+M30995,mining_requested,1,1.274942303707107,"Lowland < 1,000 m",Caatinga
+M31028,mining_requested,1,12.99380574760838,"Lowland < 1,000 m",Caatinga
+M31054,mining_requested,1,0.1279781649126838,"Lowland < 1,000 m",Caatinga
+M31063,mining_requested,1,0.0276844365579044,"Lowland < 1,000 m",Caatinga
+M31326,mining_requested,1,0.0422535481847426,"Lowland < 1,000 m",Caatinga
+M31460,mining_requested,1,0.0002481222732843,"Lowland < 1,000 m",Atlantic Forest
+M31606,mining_requested,1,12.09119695591483,"Lowland < 1,000 m",Caatinga
+M380,mining_requested,1,0.4496399880208333,"Lowland < 1,000 m",Amazon
+M5294,mining_requested,1,36.2057662577667,"Lowland < 1,000 m",Atlantic Forest
+M5294,mining_requested,2,0.012554827577359,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,mining_requested,1,64.53423275433896,"Lowland < 1,000 m",Atlantic Forest
+M5329,mining_requested,2,6.507246697395832,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,mining_requested,3,0.068824938470818,"High-altitude ≥ 1,500 m",Atlantic Forest
+M5337,mining_requested,1,11.36236929482614,"Lowland < 1,000 m",Atlantic Forest
+M5416,mining_requested,1,31.08443651501062,"Lowland < 1,000 m",Atlantic Forest
+M5459,mining_requested,1,0.2964987835401348,"Lowland < 1,000 m",Atlantic Forest
+M6132,mining_requested,1,15.64641022143265,"Lowland < 1,000 m",Cerrado
+M6132,mining_requested,2,19.31792103042087,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6327,mining_requested,1,0.6729502393803614,"Lowland < 1,000 m",Atlantic Forest
+M6356,mining_requested,1,2.118544931343826,"Lowland < 1,000 m",Cerrado
+M6356,mining_requested,2,1.442885300256587,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6383,mining_requested,1,13.01794170980007,"Lowland < 1,000 m",Atlantic Forest
+M6383,mining_requested,2,119.3716174969914,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6383,mining_requested,3,4.752603090646064,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6462,mining_requested,1,100.8217902622547,"Lowland < 1,000 m",Atlantic Forest
+M6462,mining_requested,2,171.4148285290149,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6462,mining_requested,3,22.79602266689647,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6483,mining_requested,1,0.0887330905273437,"Lowland < 1,000 m",Atlantic Forest
+M6502,mining_requested,1,4.410941436906398,"Lowland < 1,000 m",Cerrado
+M6502,mining_requested,2,1.938806006355314,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6527,mining_requested,1,0.2401944446786917,"Lowland < 1,000 m",Atlantic Forest
+M6549,mining_requested,1,5.726143869852943,"Lowland < 1,000 m",Cerrado
+M6549,mining_requested,2,13.96770654329621,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6562,mining_requested,1,0.0063855591452205,"Lowland < 1,000 m",Cerrado
+M6562,mining_requested,2,0.4932741817497702,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6650,mining_requested,1,7.365602586397024,"Lowland < 1,000 m",Atlantic Forest
+M6650,mining_requested,2,11.73807154887603,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,mining_requested,1,170.1976696413277,"Lowland < 1,000 m",Atlantic Forest
+M6704,mining_requested,2,20.3831502904182,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,mining_requested,3,0.2878947760876225,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7034,mining_requested,1,13.67561397201088,"Lowland < 1,000 m",Cerrado
+M7051,mining_requested,1,142.4064939984666,"Lowland < 1,000 m",Cerrado
+M7051,mining_requested,2,102.4343435698051,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_requested,1,636.3481665802077,"Lowland < 1,000 m",Cerrado
+M7118,mining_requested,2,1620.399278787877,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_requested,3,3.400069453952207,"High-altitude ≥ 1,500 m",Cerrado
+M7314,mining_requested,1,20.90247161710132,"Lowland < 1,000 m",Atlantic Forest
+M7405,mining_requested,1,15.43945879000268,"Lowland < 1,000 m",Atlantic Forest
+M7409,mining_requested,1,15.04331131204425,"Lowland < 1,000 m",Atlantic Forest
+M7468,mining_requested,1,112.387893715853,"Lowland < 1,000 m",Cerrado
+M7468,mining_requested,2,11.01599608346737,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7491,mining_requested,1,0.9464267616957716,"Lowland < 1,000 m",Atlantic Forest
+M7495,mining_requested,1,0.2339558362745099,"Lowland < 1,000 m",Cerrado
+M7512,mining_requested,1,10.82787564061736,"Lowland < 1,000 m",Cerrado
+M7512,mining_requested,2,1.490071803222656,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7518,mining_requested,1,104.1266964479395,"Lowland < 1,000 m",Caatinga
+M7518,mining_requested,2,39.68067907524896,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7541,mining_requested,1,63.23520886652896,"Lowland < 1,000 m",Cerrado
+M7541,mining_requested,2,61.66195171726422,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7541,mining_requested,3,0.0469794280962775,"High-altitude ≥ 1,500 m",Cerrado
+M7554,mining_requested,1,14.17752121468482,"Lowland < 1,000 m",Caatinga
+M7554,mining_requested,2,2.240125479413688,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7610,mining_requested,1,17.62465676890889,"Lowland < 1,000 m",Caatinga
+M7610,mining_requested,2,9.871678935409005,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,mining_requested,1,123.2339229852348,"Lowland < 1,000 m",Caatinga
+M7645,mining_requested,2,94.13147653257134,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,mining_requested,3,2.300503972014776,"High-altitude ≥ 1,500 m",Caatinga
+M7656,mining_requested,1,450.0660862839176,"Lowland < 1,000 m",Atlantic Forest
+M7656,mining_requested,2,142.3931171792173,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7656,mining_requested,3,0.1294907501148897,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7690,mining_requested,1,4.978533980409394,"Lowland < 1,000 m",Atlantic Forest
+M7690,mining_requested,2,1.17556796998698,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7715,mining_requested,1,55.00737303053384,"Lowland < 1,000 m",Atlantic Forest
+M7715,mining_requested,2,0.0580529985083486,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7797,mining_requested,1,81.41435978041731,"Lowland < 1,000 m",Atlantic Forest
+M7797,mining_requested,2,2.046902162572763,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7811,mining_requested,1,6.929595661751309,"Lowland < 1,000 m",Caatinga
+M7816,mining_requested,1,16.96367885615994,"Lowland < 1,000 m",Atlantic Forest
+M7816,mining_requested,2,0.7912399497242649,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7832,mining_requested,1,42.76393043942265,"Lowland < 1,000 m",Atlantic Forest
+M7832,mining_requested,2,1.783079993903186,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7846,mining_requested,1,5.037821572323075,"Lowland < 1,000 m",Atlantic Forest
+M7846,mining_requested,2,2.785287484710099,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,mining_requested,1,40.04250435353468,"Lowland < 1,000 m",Atlantic Forest
+M7849,mining_requested,2,9.04330657062268,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7873,mining_requested,1,3.988983689876307,"Lowland < 1,000 m",Caatinga
+M7873,mining_requested,2,3.39081212655484,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7873,mining_requested,3,0.114022587844669,"High-altitude ≥ 1,500 m",Caatinga
+M7889,mining_requested,1,58.15940262163443,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_requested,1,1075.640772631212,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_requested,2,67.32771296540463,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7906,mining_requested,3,0.785440824925321,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7939,mining_requested,1,6.575902606719145,"Lowland < 1,000 m",Atlantic Forest
+M7952,mining_requested,1,127.5819654969792,"Lowland < 1,000 m",Atlantic Forest
+M7990,mining_requested,1,22.48260974654556,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_requested,1,949.4755748573484,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_requested,2,0.3370719942401959,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8014,mining_requested,1,120.4493022123696,"Lowland < 1,000 m",Atlantic Forest
+M8014,mining_requested,2,0.0657570015165441,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8067,mining_requested,1,0.578392443349801,"Lowland < 1,000 m",Caatinga
+M8088,mining_requested,1,5.601871153844987,"Lowland < 1,000 m",Caatinga
+M8088,mining_requested,2,0.0827159037166819,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8181,mining_requested,1,11.69677951631818,"Lowland < 1,000 m",Atlantic Forest
+M8217,mining_requested,1,8.358811322131599,"Lowland < 1,000 m",Atlantic Forest
+M8342,mining_requested,1,74.3663202304418,"Lowland < 1,000 m",Caatinga
+M8342,mining_requested,2,0.8357282169653802,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8354,mining_requested,1,273.7064357000075,"Lowland < 1,000 m",Atlantic Forest
+M8354,mining_requested,2,1.697318167195161,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8568,mining_requested,1,15.42436862398503,"Lowland < 1,000 m",Atlantic Forest
+M8932,mining_requested,1,13.80353010820692,"Lowland < 1,000 m",Caatinga
+M8936,mining_requested,1,6.297951254815799,"Lowland < 1,000 m",Caatinga
+M8959,mining_requested,1,23.68960972359072,"Lowland < 1,000 m",Caatinga
+M9059,mining_requested,1,13.48351016624161,"Lowland < 1,000 m",Caatinga
+M9061,mining_requested,1,24.65800581665378,"Lowland < 1,000 m",Atlantic Forest
+M1,mining_exploration,1,137.5657743031501,"Lowland < 1,000 m",Amazon
+M1397,mining_exploration,1,103.7745331205385,"Lowland < 1,000 m",Amazon
+M1397,mining_exploration,2,0.0080404228515625,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M13981,mining_exploration,1,121.7563891204357,"Lowland < 1,000 m",Amazon
+M1405,mining_exploration,1,854.0203002397186,"Lowland < 1,000 m",Amazon
+M1405,mining_exploration,2,0.3617610102539061,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M14505,mining_exploration,1,152.710807113352,"Lowland < 1,000 m",Amazon
+M14505,mining_exploration,2,15.39395442285152,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M14616,mining_exploration,1,114.0548745083529,"Lowland < 1,000 m",Amazon
+M14616,mining_exploration,2,1.631954445312501,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M14747,mining_exploration,1,80.76280606673,"Lowland < 1,000 m",Amazon
+M15169,mining_exploration,1,32.10142718781,"Lowland < 1,000 m",Amazon
+M15369,mining_exploration,1,151.4849516843571,"Lowland < 1,000 m",Amazon
+M15594,mining_exploration,1,282.2136299179795,"Lowland < 1,000 m",Amazon
+M1787,mining_exploration,1,184.9460512265929,"Lowland < 1,000 m",Amazon
+M1787,mining_exploration,2,1.333393651089536,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M23507,mining_exploration,1,183.899470321409,"Lowland < 1,000 m",Amazon
+M2455,mining_exploration,1,2.010276733649277,"Lowland < 1,000 m",Pantanal
+M2467,mining_exploration,1,198.6177823075471,"Lowland < 1,000 m",Pantanal
+M25134,mining_exploration,1,1.061703619690182,"Lowland < 1,000 m",Atlantic Forest
+M25145,mining_exploration,1,6.272008074165139,"Lowland < 1,000 m",Atlantic Forest
+M25178,mining_exploration,1,4.271936973144521,"Lowland < 1,000 m",Atlantic Forest
+M2562,mining_exploration,1,1454.280129855048,"Lowland < 1,000 m",Cerrado
+M25685,mining_exploration,1,2.174262930554923,"Lowland < 1,000 m",Atlantic Forest
+M25732,mining_exploration,1,0.294780071595435,"Lowland < 1,000 m",Cerrado
+M25732,mining_exploration,2,64.05134551550057,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M25732,mining_exploration,3,0.2007420834539675,"High-altitude ≥ 1,500 m",Cerrado
+M26106,mining_exploration,1,43.82662079565988,"Lowland < 1,000 m",Atlantic Forest
+M26106,mining_exploration,2,245.0269082369357,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26106,mining_exploration,3,5.408913677713327,"High-altitude ≥ 1,500 m",Atlantic Forest
+M26197,mining_exploration,1,62.61645515214448,"Lowland < 1,000 m",Cerrado
+M26197,mining_exploration,2,2.285567696369481,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M26348,mining_exploration,1,15.84570635530769,"Lowland < 1,000 m",Atlantic Forest
+M26348,mining_exploration,2,16.7843653372507,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26529,mining_exploration,1,5.962723889868641,"Lowland < 1,000 m",Atlantic Forest
+M26529,mining_exploration,2,2.935355078890935,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26984,mining_exploration,1,33.13117680015883,"Lowland < 1,000 m",Atlantic Forest
+M26984,mining_exploration,2,146.8476416428949,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M27364,mining_exploration,1,2.081009255763635,"Lowland < 1,000 m",Cerrado
+M27485,mining_exploration,1,8.751418788099352,"Lowland < 1,000 m",Atlantic Forest
+M27485,mining_exploration,2,180.9788192212297,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M28093,mining_exploration,1,0.0453634372146905,"Lowland < 1,000 m",Cerrado
+M28120,mining_exploration,1,0.2539112494925705,"Lowland < 1,000 m",Cerrado
+M28388,mining_exploration,1,0.1235453064663756,"Lowland < 1,000 m",Cerrado
+M28394,mining_exploration,1,0.8812435187231924,"Lowland < 1,000 m",Cerrado
+M28401,mining_exploration,1,88.90568591762398,"Lowland < 1,000 m",Caatinga
+M28401,mining_exploration,2,0.0216952982287837,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M28413,mining_exploration,1,1.713290868717449,"Lowland < 1,000 m",Cerrado
+M28415,mining_exploration,1,2.910977915680529,"Lowland < 1,000 m",Cerrado
+M28415,mining_exploration,2,1.980019548600264,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M28471,mining_exploration,1,1.201588626198683,"Lowland < 1,000 m",Cerrado
+M28884,mining_exploration,1,162.2772421050011,"Lowland < 1,000 m",Atlantic Forest
+M28884,mining_exploration,2,0.022765006171492,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29052,mining_exploration,1,66.1508676256864,"Lowland < 1,000 m",Caatinga
+M29052,mining_exploration,2,40.44292259082806,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29059,mining_exploration,1,99.85378542702408,"Lowland < 1,000 m",Atlantic Forest
+M29071,mining_exploration,1,111.0738236002171,"Lowland < 1,000 m",Atlantic Forest
+M29077,mining_exploration,1,30.56747262440253,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_exploration,1,424.2102903908889,"Lowland < 1,000 m",Atlantic Forest
+M29156,mining_exploration,2,1.883726537293199,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29159,mining_exploration,1,2.558017339395688,"Lowland < 1,000 m",Atlantic Forest
+M29199,mining_exploration,1,27.74253425380873,"Lowland < 1,000 m",Atlantic Forest
+M29239,mining_exploration,1,171.406559437944,"Lowland < 1,000 m",Caatinga
+M29239,mining_exploration,2,176.2248247989058,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29239,mining_exploration,3,5.958096288602935,"High-altitude ≥ 1,500 m",Caatinga
+M29297,mining_exploration,1,66.1250741176221,"Lowland < 1,000 m",Atlantic Forest
+M29339,mining_exploration,1,1.412069061429609,"Lowland < 1,000 m",Atlantic Forest
+M29392,mining_exploration,1,4.55837141384038,"Lowland < 1,000 m",Atlantic Forest
+M29395,mining_exploration,1,6.590343833789063,"Lowland < 1,000 m",Atlantic Forest
+M29415,mining_exploration,1,57.71410289082869,"Lowland < 1,000 m",Caatinga
+M29417,mining_exploration,1,3.959503655508949,"Lowland < 1,000 m",Atlantic Forest
+M29420,mining_exploration,1,6.755104926767382,"Lowland < 1,000 m",Atlantic Forest
+M29424,mining_exploration,1,3.022805939782478,"Lowland < 1,000 m",Atlantic Forest
+M29455,mining_exploration,1,308.1678394748516,"Lowland < 1,000 m",Atlantic Forest
+M29467,mining_exploration,1,5.033789547773055,"Lowland < 1,000 m",Atlantic Forest
+M29477,mining_exploration,1,35.21620225035195,"Lowland < 1,000 m",Atlantic Forest
+M29487,mining_exploration,1,18.07764201267618,"Lowland < 1,000 m",Atlantic Forest
+M29875,mining_exploration,1,219.4072273209053,"Lowland < 1,000 m",Atlantic Forest
+M29917,mining_exploration,1,147.1217077823141,"Lowland < 1,000 m",Atlantic Forest
+M29917,mining_exploration,2,1.658891878994332,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29944,mining_exploration,1,157.2423424388626,"Lowland < 1,000 m",Caatinga
+M29944,mining_exploration,2,0.034893918738511,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29950,mining_exploration,1,34.15452564059443,"Lowland < 1,000 m",Atlantic Forest
+M30091,mining_exploration,1,11.34655819116888,"Lowland < 1,000 m",Caatinga
+M30092,mining_exploration,1,79.62483362771317,"Lowland < 1,000 m",Caatinga
+M30096,mining_exploration,1,4.172473060338155,"Lowland < 1,000 m",Caatinga
+M30136,mining_exploration,1,0.9560005310987288,"Lowland < 1,000 m",Caatinga
+M30201,mining_exploration,1,335.8426041008992,"Lowland < 1,000 m",Atlantic Forest
+M30201,mining_exploration,2,0.0931949931640625,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M30203,mining_exploration,1,588.7401074311217,"Lowland < 1,000 m",Caatinga
+M30203,mining_exploration,2,8.219462699597868,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M30234,mining_exploration,1,877.4424651777484,"Lowland < 1,000 m",Atlantic Forest
+M30234,mining_exploration,2,0.2258886904296876,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M30277,mining_exploration,1,784.5799775695887,"Lowland < 1,000 m",Caatinga
+M30295,mining_exploration,1,2.227133145011873,"Lowland < 1,000 m",Caatinga
+M30337,mining_exploration,1,0.9026080718558528,"Lowland < 1,000 m",Caatinga
+M30378,mining_exploration,1,11.13455016045504,"Lowland < 1,000 m",Caatinga
+M30379,mining_exploration,1,35.99392026472869,"Lowland < 1,000 m",Atlantic Forest
+M30409,mining_exploration,1,27.27987254545599,"Lowland < 1,000 m",Atlantic Forest
+M30417,mining_exploration,1,81.72564075749031,"Lowland < 1,000 m",Atlantic Forest
+M30419,mining_exploration,1,94.70858221689495,"Lowland < 1,000 m",Atlantic Forest
+M30428,mining_exploration,1,45.6666489258274,"Lowland < 1,000 m",Atlantic Forest
+M30437,mining_exploration,1,15.5852760860658,"Lowland < 1,000 m",Caatinga
+M30446,mining_exploration,1,19.24793128626707,"Lowland < 1,000 m",Caatinga
+M30464,mining_exploration,1,9.910944172799908,"Lowland < 1,000 m",Caatinga
+M30475,mining_exploration,1,7.156533868510603,"Lowland < 1,000 m",Caatinga
+M30479,mining_exploration,1,5.39561160538638,"Lowland < 1,000 m",Caatinga
+M30481,mining_exploration,1,4.515920849657208,"Lowland < 1,000 m",Caatinga
+M30494,mining_exploration,1,19.50975986652118,"Lowland < 1,000 m",Caatinga
+M30497,mining_exploration,1,87.22837785717732,"Lowland < 1,000 m",Caatinga
+M30498,mining_exploration,1,13.10844706373123,"Lowland < 1,000 m",Caatinga
+M30505,mining_exploration,1,819.2339853996522,"Lowland < 1,000 m",Caatinga
+M30505,mining_exploration,2,1.424732980522366,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M30506,mining_exploration,1,3.882608225819527,"Lowland < 1,000 m",Caatinga
+M30514,mining_exploration,1,5.700569076897521,"Lowland < 1,000 m",Caatinga
+M30516,mining_exploration,1,0.609161896279488,"Lowland < 1,000 m",Caatinga
+M30539,mining_exploration,1,36.26447048581332,"Lowland < 1,000 m",Caatinga
+M30542,mining_exploration,1,90.9318100788148,"Lowland < 1,000 m",Caatinga
+M30564,mining_exploration,1,9.359461927188637,"Lowland < 1,000 m",Caatinga
+M30567,mining_exploration,1,2.259510534692865,"Lowland < 1,000 m",Caatinga
+M30578,mining_exploration,1,13.52766972117992,"Lowland < 1,000 m",Caatinga
+M30588,mining_exploration,1,1.179814917490043,"Lowland < 1,000 m",Caatinga
+M30596,mining_exploration,1,7.105198381228939,"Lowland < 1,000 m",Caatinga
+M30600,mining_exploration,1,33.20412609488542,"Lowland < 1,000 m",Caatinga
+M30622,mining_exploration,1,0.1193772311274509,"Lowland < 1,000 m",Caatinga
+M30624,mining_exploration,1,18.84497006160955,"Lowland < 1,000 m",Caatinga
+M30629,mining_exploration,1,9.645186991413912,"Lowland < 1,000 m",Caatinga
+M30644,mining_exploration,1,2.09477955966605,"Lowland < 1,000 m",Caatinga
+M30646,mining_exploration,1,3.658288356902953,"Lowland < 1,000 m",Caatinga
+M30670,mining_exploration,1,5.563095121088017,"Lowland < 1,000 m",Caatinga
+M30696,mining_exploration,1,18.55367556890892,"Lowland < 1,000 m",Caatinga
+M30697,mining_exploration,1,0.0011960453431372,"Lowland < 1,000 m",Caatinga
+M30717,mining_exploration,1,7.239757085018389,"Lowland < 1,000 m",Caatinga
+M30739,mining_exploration,1,3.823033172221583,"Lowland < 1,000 m",Caatinga
+M30745,mining_exploration,1,11.93010016878449,"Lowland < 1,000 m",Caatinga
+M30794,mining_exploration,1,15.63531691106197,"Lowland < 1,000 m",Caatinga
+M30795,mining_exploration,1,4.459082424931069,"Lowland < 1,000 m",Caatinga
+M30861,mining_exploration,1,2.470919723987055,"Lowland < 1,000 m",Caatinga
+M30917,mining_exploration,1,1.981889511395148,"Lowland < 1,000 m",Caatinga
+M30936,mining_exploration,1,5.12774837350645,"Lowland < 1,000 m",Caatinga
+M30948,mining_exploration,1,5.555377944671026,"Lowland < 1,000 m",Caatinga
+M30965,mining_exploration,1,17.05526468849951,"Lowland < 1,000 m",Caatinga
+M30966,mining_exploration,1,12.82303796016385,"Lowland < 1,000 m",Caatinga
+M30989,mining_exploration,1,4.553521062635958,"Lowland < 1,000 m",Caatinga
+M30995,mining_exploration,1,40.47231548806304,"Lowland < 1,000 m",Caatinga
+M30998,mining_exploration,1,6.361784806682756,"Lowland < 1,000 m",Caatinga
+M31028,mining_exploration,1,0.2982625718998927,"Lowland < 1,000 m",Caatinga
+M31041,mining_exploration,1,29.7419617846467,"Lowland < 1,000 m",Caatinga
+M31043,mining_exploration,1,9.042905727198203,"Lowland < 1,000 m",Caatinga
+M31054,mining_exploration,1,3.141814327077593,"Lowland < 1,000 m",Caatinga
+M31063,mining_exploration,1,17.29545170051699,"Lowland < 1,000 m",Caatinga
+M31148,mining_exploration,1,19.42522260408621,"Lowland < 1,000 m",Caatinga
+M31178,mining_exploration,1,29.14005672892345,"Lowland < 1,000 m",Caatinga
+M31217,mining_exploration,1,5.043058675725728,"Lowland < 1,000 m",Caatinga
+M31326,mining_exploration,1,178.4387168534169,"Lowland < 1,000 m",Caatinga
+M31606,mining_exploration,1,327.4951397906712,"Lowland < 1,000 m",Caatinga
+M31624,mining_exploration,1,24.77046521977822,"Lowland < 1,000 m",Caatinga
+M380,mining_exploration,1,160.766198921299,"Lowland < 1,000 m",Amazon
+M380,mining_exploration,2,84.9042150974469,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M380,mining_exploration,3,0.1147956126359528,"High-altitude ≥ 1,500 m",Amazon
+M5294,mining_exploration,1,304.0865297056277,"Lowland < 1,000 m",Atlantic Forest
+M5294,mining_exploration,2,0.8977353925857844,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,mining_exploration,1,1580.696192157066,"Lowland < 1,000 m",Atlantic Forest
+M5329,mining_exploration,2,163.6379307080277,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,mining_exploration,3,1.942998092788757,"High-altitude ≥ 1,500 m",Atlantic Forest
+M5337,mining_exploration,1,30.36322564084719,"Lowland < 1,000 m",Atlantic Forest
+M5416,mining_exploration,1,54.3840151393831,"Lowland < 1,000 m",Atlantic Forest
+M5429,mining_exploration,1,6.48180214433016,"Lowland < 1,000 m",Atlantic Forest
+M5459,mining_exploration,1,10.83321600983646,"Lowland < 1,000 m",Atlantic Forest
+M6132,mining_exploration,1,380.1557331021703,"Lowland < 1,000 m",Cerrado
+M6132,mining_exploration,2,407.1061640530778,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6327,mining_exploration,1,29.57847663322415,"Lowland < 1,000 m",Atlantic Forest
+M6356,mining_exploration,1,59.24576430276134,"Lowland < 1,000 m",Cerrado
+M6356,mining_exploration,2,17.74002467116083,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6383,mining_exploration,1,60.8202401138598,"Lowland < 1,000 m",Atlantic Forest
+M6383,mining_exploration,2,168.0369941348892,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6383,mining_exploration,3,3.465026984748395,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6462,mining_exploration,1,938.5033843732132,"Lowland < 1,000 m",Atlantic Forest
+M6462,mining_exploration,2,1490.531024698174,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6462,mining_exploration,3,334.7988476436852,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6477,mining_exploration,1,8.37895321027499,"Lowland < 1,000 m",Atlantic Forest
+M6483,mining_exploration,1,2.888362989583334,"Lowland < 1,000 m",Atlantic Forest
+M6502,mining_exploration,1,3.274382169364657,"Lowland < 1,000 m",Cerrado
+M6502,mining_exploration,2,0.0139542181985294,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6527,mining_exploration,1,9.831827921404008,"Lowland < 1,000 m",Atlantic Forest
+M6527,mining_exploration,2,3.075741215653721,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6549,mining_exploration,1,162.3548507849279,"Lowland < 1,000 m",Cerrado
+M6549,mining_exploration,2,129.8303194752484,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6554,mining_exploration,1,4.140009145224406,"Lowland < 1,000 m",Atlantic Forest
+M6554,mining_exploration,2,1.216771577182904,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6562,mining_exploration,1,0.9872964741574748,"Lowland < 1,000 m",Cerrado
+M6562,mining_exploration,2,0.6176864458103559,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6650,mining_exploration,1,70.0268851603289,"Lowland < 1,000 m",Atlantic Forest
+M6650,mining_exploration,2,56.83544384197707,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6671,mining_exploration,1,10.92563226967684,"Lowland < 1,000 m",Atlantic Forest
+M6671,mining_exploration,2,0.3372351813419118,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,mining_exploration,1,1114.775173547893,"Lowland < 1,000 m",Atlantic Forest
+M6704,mining_exploration,2,147.3904931050943,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,mining_exploration,3,2.344309990770528,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7028,mining_exploration,1,1.415798312856159,"Lowland < 1,000 m",Cerrado
+M7034,mining_exploration,1,49.16650544435484,"Lowland < 1,000 m",Cerrado
+M7034,mining_exploration,2,0.2411792071289061,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7051,mining_exploration,1,559.9335438651703,"Lowland < 1,000 m",Cerrado
+M7051,mining_exploration,2,280.2084380606002,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_exploration,1,3571.097929394098,"Lowland < 1,000 m",Cerrado
+M7118,mining_exploration,2,5016.740786571154,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,mining_exploration,3,76.65045547407166,"High-altitude ≥ 1,500 m",Cerrado
+M7134,mining_exploration,1,50.88793201982851,"Lowland < 1,000 m",Cerrado
+M7314,mining_exploration,1,72.65941302821113,"Lowland < 1,000 m",Atlantic Forest
+M7405,mining_exploration,1,25.96063998681032,"Lowland < 1,000 m",Atlantic Forest
+M7409,mining_exploration,1,254.0237324542987,"Lowland < 1,000 m",Atlantic Forest
+M7468,mining_exploration,1,654.4868492683984,"Lowland < 1,000 m",Cerrado
+M7468,mining_exploration,2,60.28715114376749,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7468,mining_exploration,3,0.0301909583429074,"High-altitude ≥ 1,500 m",Cerrado
+M7475,mining_exploration,1,188.9793975513333,"Lowland < 1,000 m",Caatinga
+M7475,mining_exploration,2,2.049268941392849,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7491,mining_exploration,1,18.78454950005741,"Lowland < 1,000 m",Atlantic Forest
+M7494,mining_exploration,1,1.553587417472809,"Lowland < 1,000 m",Cerrado
+M7512,mining_exploration,1,79.53088615800932,"Lowland < 1,000 m",Cerrado
+M7512,mining_exploration,2,0.1713463917700673,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7518,mining_exploration,1,3052.570490292047,"Lowland < 1,000 m",Caatinga
+M7518,mining_exploration,2,476.7867735605772,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7541,mining_exploration,1,999.2661966315648,"Lowland < 1,000 m",Cerrado
+M7541,mining_exploration,2,604.7191324134816,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7541,mining_exploration,3,8.056493243290436,"High-altitude ≥ 1,500 m",Cerrado
+M7554,mining_exploration,1,426.6433213056562,"Lowland < 1,000 m",Caatinga
+M7554,mining_exploration,2,139.3762502800825,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7610,mining_exploration,1,122.7820804010127,"Lowland < 1,000 m",Caatinga
+M7610,mining_exploration,2,26.13929111051059,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,mining_exploration,1,1546.55793275564,"Lowland < 1,000 m",Caatinga
+M7645,mining_exploration,2,1234.411484292303,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,mining_exploration,3,17.47546931794,"High-altitude ≥ 1,500 m",Caatinga
+M7656,mining_exploration,1,663.6106643119838,"Lowland < 1,000 m",Atlantic Forest
+M7656,mining_exploration,2,458.5419547102267,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7656,mining_exploration,3,8.4113208219765,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7690,mining_exploration,1,145.749527149372,"Lowland < 1,000 m",Atlantic Forest
+M7690,mining_exploration,2,1.398351629384958,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7715,mining_exploration,1,693.1809325473874,"Lowland < 1,000 m",Atlantic Forest
+M7715,mining_exploration,2,0.0864469461952359,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7751,mining_exploration,1,0.5839009153013937,"Lowland < 1,000 m",Caatinga
+M7797,mining_exploration,1,1063.482499317231,"Lowland < 1,000 m",Atlantic Forest
+M7797,mining_exploration,2,42.48261355303908,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7797,mining_exploration,3,0.12931369140625,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7811,mining_exploration,1,344.6793697014983,"Lowland < 1,000 m",Caatinga
+M7811,mining_exploration,2,4.2549177341835,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7816,mining_exploration,1,23.54092264640965,"Lowland < 1,000 m",Atlantic Forest
+M7816,mining_exploration,2,10.23415938224763,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7832,mining_exploration,1,253.4906451736113,"Lowland < 1,000 m",Atlantic Forest
+M7832,mining_exploration,2,9.09457654883392,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7846,mining_exploration,1,28.23249855722286,"Lowland < 1,000 m",Atlantic Forest
+M7846,mining_exploration,2,4.170887674400668,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,mining_exploration,1,161.1253225829169,"Lowland < 1,000 m",Atlantic Forest
+M7849,mining_exploration,2,28.8621882035712,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,mining_exploration,3,0.435149616930913,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7873,mining_exploration,1,237.3551474241311,"Lowland < 1,000 m",Caatinga
+M7873,mining_exploration,2,662.4755570905883,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7873,mining_exploration,3,146.9024719476104,"High-altitude ≥ 1,500 m",Caatinga
+M7889,mining_exploration,1,174.2594820931243,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_exploration,1,3097.172095494472,"Lowland < 1,000 m",Atlantic Forest
+M7906,mining_exploration,2,101.7539875704481,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7939,mining_exploration,1,224.5136600939214,"Lowland < 1,000 m",Atlantic Forest
+M7952,mining_exploration,1,721.0668028215143,"Lowland < 1,000 m",Atlantic Forest
+M7952,mining_exploration,2,1.952355914340152,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7990,mining_exploration,1,43.97411133361843,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_exploration,1,1733.821303599327,"Lowland < 1,000 m",Atlantic Forest
+M8002,mining_exploration,2,4.469771101593139,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8002,mining_exploration,3,0.1375202109375,"High-altitude ≥ 1,500 m",Atlantic Forest
+M8003,mining_exploration,1,48.02092678578227,"Lowland < 1,000 m",Caatinga
+M8003,mining_exploration,2,12.19857601644069,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8014,mining_exploration,1,5177.417167239182,"Lowland < 1,000 m",Atlantic Forest
+M8014,mining_exploration,2,8.56744581544692,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8052,mining_exploration,1,36.21778900298322,"Lowland < 1,000 m",Caatinga
+M8052,mining_exploration,2,15.29185449176428,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8067,mining_exploration,1,46.28218347867841,"Lowland < 1,000 m",Caatinga
+M8067,mining_exploration,2,12.64803053928076,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8088,mining_exploration,1,115.7762673538544,"Lowland < 1,000 m",Caatinga
+M8088,mining_exploration,2,4.364300308034617,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8181,mining_exploration,1,33.79639857400407,"Lowland < 1,000 m",Atlantic Forest
+M8217,mining_exploration,1,31.30326324143343,"Lowland < 1,000 m",Atlantic Forest
+M8342,mining_exploration,1,1352.97138548118,"Lowland < 1,000 m",Caatinga
+M8342,mining_exploration,2,41.2409828989908,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8354,mining_exploration,1,1919.202092350168,"Lowland < 1,000 m",Atlantic Forest
+M8354,mining_exploration,2,38.64105148666901,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8568,mining_exploration,1,123.3599582222902,"Lowland < 1,000 m",Atlantic Forest
+M8594,mining_exploration,1,20.85790811186056,"Lowland < 1,000 m",Caatinga
+M8695,mining_exploration,1,27.41207648814729,"Lowland < 1,000 m",Atlantic Forest
+M8822,mining_exploration,1,61.21944564007548,"Lowland < 1,000 m",Caatinga
+M8822,mining_exploration,2,0.44165645703125,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8840,mining_exploration,1,7.421388851215928,"Lowland < 1,000 m",Caatinga
+M8844,mining_exploration,1,6.364199397797955,"Lowland < 1,000 m",Caatinga
+M8851,mining_exploration,1,4.01908461639668,"Lowland < 1,000 m",Caatinga
+M8932,mining_exploration,1,328.7740762594401,"Lowland < 1,000 m",Caatinga
+M8932,mining_exploration,2,0.0010067426470588,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8936,mining_exploration,1,73.8218395977962,"Lowland < 1,000 m",Caatinga
+M8959,mining_exploration,1,1193.122087510314,"Lowland < 1,000 m",Caatinga
+M8978,mining_exploration,1,78.2234405687033,"Lowland < 1,000 m",Caatinga
+M8978,mining_exploration,2,21.98290493439797,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M9059,mining_exploration,1,409.6347820319706,"Lowland < 1,000 m",Caatinga
+M9061,mining_exploration,1,2.711050426899512,"Lowland < 1,000 m",Atlantic Forest
+M1,landslide_high,1,150.6139925180584,"Lowland < 1,000 m",Amazon
+M5,landslide_high,1,62.95061468880169,"Lowland < 1,000 m",Amazon
+M8,landslide_high,1,34.3268293831229,"Lowland < 1,000 m",Amazon
+M275,landslide_high,1,122.4853489613459,"Lowland < 1,000 m",Amazon
+M275,landslide_high,2,75.99466578984602,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M275,landslide_high,3,90.98291758028076,"High-altitude ≥ 1,500 m",Amazon
+M280,landslide_high,1,1574.799227945061,"Lowland < 1,000 m",Amazon
+M280,landslide_high,2,357.1507617961096,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M280,landslide_high,3,136.9048884878555,"High-altitude ≥ 1,500 m",Amazon
+M380,landslide_high,1,2031.932227561035,"Lowland < 1,000 m",Amazon
+M380,landslide_high,2,404.2123707000542,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M380,landslide_high,3,42.86465133240866,"High-altitude ≥ 1,500 m",Amazon
+M888,landslide_high,1,263.7749519077605,"Lowland < 1,000 m",Amazon
+M888,landslide_high,2,34.89936915310392,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M888,landslide_high,3,0.9973289409179672,"High-altitude ≥ 1,500 m",Amazon
+M951,landslide_high,1,372.0994561246373,"Lowland < 1,000 m",Amazon
+M951,landslide_high,2,92.19120059435508,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M951,landslide_high,3,9.542397262050006,"High-altitude ≥ 1,500 m",Amazon
+M1397,landslide_high,1,64.83158659453167,"Lowland < 1,000 m",Amazon
+M1397,landslide_high,2,0.0080404228515625,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M1405,landslide_high,1,376.965441634898,"Lowland < 1,000 m",Amazon
+M1405,landslide_high,2,0.2492125166015624,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M1787,landslide_high,1,18.94882270355962,"Lowland < 1,000 m",Amazon
+M1787,landslide_high,2,0.3517456653416053,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M1974,landslide_high,1,23.83769959777891,"Lowland < 1,000 m",Amazon
+M2455,landslide_high,1,171.8587276327872,"Lowland < 1,000 m",Pantanal
+M2467,landslide_high,1,95.29856754608976,"Lowland < 1,000 m",Pantanal
+M2467,landslide_high,2,0.0900568650677849,"Transitional mid-elevation 1,000–1,500 m",Pantanal
+M2562,landslide_high,1,1459.726421581332,"Lowland < 1,000 m",Cerrado
+M5294,landslide_high,1,111.5331468415635,"Lowland < 1,000 m",Atlantic Forest
+M5294,landslide_high,2,0.0048937115904564,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,landslide_high,1,3788.515847977714,"Lowland < 1,000 m",Atlantic Forest
+M5329,landslide_high,2,81.45631788333372,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5329,landslide_high,3,5.525727617266002,"High-altitude ≥ 1,500 m",Atlantic Forest
+M5337,landslide_high,1,131.1300948183533,"Lowland < 1,000 m",Atlantic Forest
+M5337,landslide_high,2,24.64485128712288,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M5416,landslide_high,1,21.55735383881197,"Lowland < 1,000 m",Atlantic Forest
+M5429,landslide_high,1,2.182136548420273,"Lowland < 1,000 m",Atlantic Forest
+M5459,landslide_high,1,12.98063785985558,"Lowland < 1,000 m",Atlantic Forest
+M5664,landslide_high,1,1.308688062444468,"Lowland < 1,000 m",Atlantic Forest
+M5666,landslide_high,1,22.7801073729514,"Lowland < 1,000 m",Atlantic Forest
+M6132,landslide_high,1,31.74918966163258,"Lowland < 1,000 m",Cerrado
+M6132,landslide_high,2,54.48392965406517,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6327,landslide_high,1,125.6800826669509,"Lowland < 1,000 m",Atlantic Forest
+M6327,landslide_high,2,0.0795014105947457,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6356,landslide_high,1,17.00201585185355,"Lowland < 1,000 m",Cerrado
+M6356,landslide_high,2,8.037061997627557,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6383,landslide_high,1,26.90641649565526,"Lowland < 1,000 m",Atlantic Forest
+M6383,landslide_high,2,240.8237062680147,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6383,landslide_high,3,15.85005330130017,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6462,landslide_high,1,2441.487591846778,"Lowland < 1,000 m",Atlantic Forest
+M6462,landslide_high,2,4942.978846411433,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6462,landslide_high,3,1424.68834644309,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6477,landslide_high,1,36.22544822797597,"Lowland < 1,000 m",Atlantic Forest
+M6483,landslide_high,1,22.19145999668922,"Lowland < 1,000 m",Atlantic Forest
+M6502,landslide_high,1,1.585882425440412,"Lowland < 1,000 m",Cerrado
+M6502,landslide_high,2,0.0070077633444393,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6527,landslide_high,1,10.85843741112325,"Lowland < 1,000 m",Atlantic Forest
+M6527,landslide_high,2,4.697998204235604,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6549,landslide_high,1,36.95860399088346,"Lowland < 1,000 m",Cerrado
+M6549,landslide_high,2,70.98597309615323,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M6554,landslide_high,1,2.790794305495554,"Lowland < 1,000 m",Atlantic Forest
+M6554,landslide_high,2,0.7913371423962166,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6650,landslide_high,1,134.7961846046587,"Lowland < 1,000 m",Atlantic Forest
+M6650,landslide_high,2,217.4956770530283,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6650,landslide_high,3,3.814200995500147,"High-altitude ≥ 1,500 m",Atlantic Forest
+M6671,landslide_high,1,63.3713824587941,"Lowland < 1,000 m",Atlantic Forest
+M6671,landslide_high,2,2.243880859428612,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,landslide_high,1,7774.919523225126,"Lowland < 1,000 m",Atlantic Forest
+M6704,landslide_high,2,2578.44322745954,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M6704,landslide_high,3,402.5093326861282,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7028,landslide_high,1,0.8104648008597581,"Lowland < 1,000 m",Cerrado
+M7051,landslide_high,1,27.26871892795836,"Lowland < 1,000 m",Cerrado
+M7051,landslide_high,2,11.10745052645335,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7071,landslide_high,1,36.79012219598264,"Lowland < 1,000 m",Atlantic Forest
+M7071,landslide_high,2,0.0741312329101562,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7118,landslide_high,1,1621.802090101647,"Lowland < 1,000 m",Cerrado
+M7118,landslide_high,2,2455.438162103793,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7118,landslide_high,3,96.1868684138018,"High-altitude ≥ 1,500 m",Cerrado
+M7204,landslide_high,1,10.0983851762466,"Lowland < 1,000 m",Atlantic Forest
+M7314,landslide_high,1,354.1600369447265,"Lowland < 1,000 m",Atlantic Forest
+M7314,landslide_high,2,0.0074249731445312,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7405,landslide_high,1,43.36038243197321,"Lowland < 1,000 m",Atlantic Forest
+M7409,landslide_high,1,193.8927872461358,"Lowland < 1,000 m",Atlantic Forest
+M7468,landslide_high,1,213.6648247299719,"Lowland < 1,000 m",Cerrado
+M7468,landslide_high,2,84.82698405675788,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7468,landslide_high,3,0.2530854027707566,"High-altitude ≥ 1,500 m",Cerrado
+M7475,landslide_high,1,50.7888727814261,"Lowland < 1,000 m",Caatinga
+M7475,landslide_high,2,38.39105978474068,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7491,landslide_high,1,19.91676436708589,"Lowland < 1,000 m",Atlantic Forest
+M7494,landslide_high,1,0.9163254084597128,"Lowland < 1,000 m",Cerrado
+M7512,landslide_high,1,90.19818129446443,"Lowland < 1,000 m",Cerrado
+M7512,landslide_high,2,38.24508824677726,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7518,landslide_high,1,1448.272959542209,"Lowland < 1,000 m",Caatinga
+M7518,landslide_high,2,172.3384171553956,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7541,landslide_high,1,509.6948006753239,"Lowland < 1,000 m",Cerrado
+M7541,landslide_high,2,595.501552746119,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M7541,landslide_high,3,9.043472197265622,"High-altitude ≥ 1,500 m",Cerrado
+M7554,landslide_high,1,161.6339938648488,"Lowland < 1,000 m",Caatinga
+M7554,landslide_high,2,31.33428598563494,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7610,landslide_high,1,64.98855234211426,"Lowland < 1,000 m",Caatinga
+M7610,landslide_high,2,20.36971519871704,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,landslide_high,1,542.0069456838305,"Lowland < 1,000 m",Caatinga
+M7645,landslide_high,2,448.3940764485358,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7645,landslide_high,3,26.4311723659103,"High-altitude ≥ 1,500 m",Caatinga
+M7656,landslide_high,1,1521.913191940246,"Lowland < 1,000 m",Atlantic Forest
+M7656,landslide_high,2,1085.049946581516,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7656,landslide_high,3,124.8347552350584,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7690,landslide_high,1,355.0005005779909,"Lowland < 1,000 m",Atlantic Forest
+M7690,landslide_high,2,3.418249555175785,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7715,landslide_high,1,581.5331027148479,"Lowland < 1,000 m",Atlantic Forest
+M7715,landslide_high,2,0.7191296406249998,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7797,landslide_high,1,1092.833662994538,"Lowland < 1,000 m",Atlantic Forest
+M7797,landslide_high,2,43.39572571978599,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7797,landslide_high,3,0.12931369140625,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7811,landslide_high,1,68.06688318805705,"Lowland < 1,000 m",Caatinga
+M7811,landslide_high,2,0.2463607684972426,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7816,landslide_high,1,57.22603350228898,"Lowland < 1,000 m",Atlantic Forest
+M7816,landslide_high,2,21.8566261886604,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7832,landslide_high,1,251.1589718954221,"Lowland < 1,000 m",Atlantic Forest
+M7832,landslide_high,2,10.92715121790754,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7846,landslide_high,1,37.92716399372152,"Lowland < 1,000 m",Atlantic Forest
+M7846,landslide_high,2,7.12102759258768,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,landslide_high,1,178.3499854856418,"Lowland < 1,000 m",Atlantic Forest
+M7849,landslide_high,2,38.36152313997583,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7849,landslide_high,3,0.6375342287032781,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7873,landslide_high,1,41.94023510309641,"Lowland < 1,000 m",Caatinga
+M7873,landslide_high,2,244.840745425791,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M7873,landslide_high,3,85.37978374646138,"High-altitude ≥ 1,500 m",Caatinga
+M7889,landslide_high,1,178.5576956588608,"Lowland < 1,000 m",Atlantic Forest
+M7906,landslide_high,1,5408.611907642306,"Lowland < 1,000 m",Atlantic Forest
+M7906,landslide_high,2,203.2512046320654,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7906,landslide_high,3,3.290038925471056,"High-altitude ≥ 1,500 m",Atlantic Forest
+M7939,landslide_high,1,203.0583236109649,"Lowland < 1,000 m",Atlantic Forest
+M7952,landslide_high,1,778.5160609392331,"Lowland < 1,000 m",Atlantic Forest
+M7952,landslide_high,2,2.824814580566406,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M7990,landslide_high,1,83.42410011522671,"Lowland < 1,000 m",Atlantic Forest
+M8002,landslide_high,1,3257.030822172782,"Lowland < 1,000 m",Atlantic Forest
+M8002,landslide_high,2,4.808729144356996,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8002,landslide_high,3,0.1375202109375,"High-altitude ≥ 1,500 m",Atlantic Forest
+M8003,landslide_high,1,14.93089141122679,"Lowland < 1,000 m",Caatinga
+M8003,landslide_high,2,5.279740833886724,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8014,landslide_high,1,3523.209687867114,"Lowland < 1,000 m",Atlantic Forest
+M8014,landslide_high,2,8.195073437484686,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8052,landslide_high,1,19.47402124360663,"Lowland < 1,000 m",Caatinga
+M8052,landslide_high,2,11.09972874770029,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8067,landslide_high,1,16.06976446333487,"Lowland < 1,000 m",Caatinga
+M8067,landslide_high,2,7.449553007063829,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8088,landslide_high,1,69.71393611034212,"Lowland < 1,000 m",Caatinga
+M8088,landslide_high,2,2.838817986803004,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8181,landslide_high,1,67.97906291598235,"Lowland < 1,000 m",Atlantic Forest
+M8217,landslide_high,1,39.73862040452872,"Lowland < 1,000 m",Atlantic Forest
+M8342,landslide_high,1,613.0423587073628,"Lowland < 1,000 m",Caatinga
+M8342,landslide_high,2,38.3599235839672,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8354,landslide_high,1,1970.562989815786,"Lowland < 1,000 m",Atlantic Forest
+M8354,landslide_high,2,39.9986456634134,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M8568,landslide_high,1,97.26107101085154,"Lowland < 1,000 m",Atlantic Forest
+M8594,landslide_high,1,2.248342301390168,"Lowland < 1,000 m",Caatinga
+M8695,landslide_high,1,16.18450355140545,"Lowland < 1,000 m",Atlantic Forest
+M8822,landslide_high,1,381.9975062939397,"Lowland < 1,000 m",Caatinga
+M8822,landslide_high,2,0.3383666058134191,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8840,landslide_high,1,1.477631366400506,"Lowland < 1,000 m",Caatinga
+M8851,landslide_high,1,0.8577311196691183,"Lowland < 1,000 m",Caatinga
+M8932,landslide_high,1,629.04589239538,"Lowland < 1,000 m",Caatinga
+M8932,landslide_high,2,0.5786532925494029,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M8936,landslide_high,1,43.13516689244472,"Lowland < 1,000 m",Caatinga
+M8959,landslide_high,1,230.0294018624109,"Lowland < 1,000 m",Caatinga
+M8978,landslide_high,1,108.2808960059199,"Lowland < 1,000 m",Caatinga
+M8978,landslide_high,2,26.00304942035263,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M9059,landslide_high,1,484.3314644754629,"Lowland < 1,000 m",Caatinga
+M9059,landslide_high,2,2.171411722656252,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M13180,landslide_high,1,82.80453230443578,"Lowland < 1,000 m",Amazon
+M13180,landslide_high,2,5.099181919921886,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M13336,landslide_high,1,10.0019848651406,"Lowland < 1,000 m",Amazon
+M13341,landslide_high,1,54.10970788529642,"Lowland < 1,000 m",Amazon
+M13433,landslide_high,1,17.73913534739593,"Lowland < 1,000 m",Amazon
+M13453,landslide_high,1,37.79194399743061,"Lowland < 1,000 m",Amazon
+M13453,landslide_high,2,17.18527907755429,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M13453,landslide_high,3,0.048226283203125,"High-altitude ≥ 1,500 m",Amazon
+M13472,landslide_high,1,86.03777889672969,"Lowland < 1,000 m",Amazon
+M13472,landslide_high,2,0.0241263569335937,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M13981,landslide_high,1,80.95223159276338,"Lowland < 1,000 m",Amazon
+M14505,landslide_high,1,108.2426402182617,"Lowland < 1,000 m",Amazon
+M14505,landslide_high,2,10.22812928918121,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M14616,landslide_high,1,98.04601167595558,"Lowland < 1,000 m",Amazon
+M14616,landslide_high,2,1.554179178804765,"Transitional mid-elevation 1,000–1,500 m",Amazon
+M14747,landslide_high,1,44.25524076301109,"Lowland < 1,000 m",Amazon
+M15169,landslide_high,1,99.8167486404674,"Lowland < 1,000 m",Amazon
+M15369,landslide_high,1,112.2883170724508,"Lowland < 1,000 m",Amazon
+M15594,landslide_high,1,55.73581146738688,"Lowland < 1,000 m",Amazon
+M23507,landslide_high,1,46.26982225250664,"Lowland < 1,000 m",Amazon
+M25134,landslide_high,1,1.32227288462776,"Lowland < 1,000 m",Atlantic Forest
+M25145,landslide_high,1,3.25963289221623,"Lowland < 1,000 m",Atlantic Forest
+M25226,landslide_high,1,3.680445072560515,"Lowland < 1,000 m",Atlantic Forest
+M25685,landslide_high,1,15.751697224617,"Lowland < 1,000 m",Atlantic Forest
+M25732,landslide_high,1,2.201200848094748,"Lowland < 1,000 m",Cerrado
+M25732,landslide_high,2,161.3368876502397,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M25732,landslide_high,3,14.36489503781979,"High-altitude ≥ 1,500 m",Cerrado
+M26106,landslide_high,1,69.5713142757902,"Lowland < 1,000 m",Atlantic Forest
+M26106,landslide_high,2,244.4060788898735,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26106,landslide_high,3,2.846908635958565,"High-altitude ≥ 1,500 m",Atlantic Forest
+M26197,landslide_high,1,1.713178235412836,"Lowland < 1,000 m",Cerrado
+M26197,landslide_high,2,0.0013301930721507,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M26348,landslide_high,1,47.55175994418549,"Lowland < 1,000 m",Atlantic Forest
+M26348,landslide_high,2,55.20235657451518,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26529,landslide_high,1,47.72162017481581,"Lowland < 1,000 m",Atlantic Forest
+M26529,landslide_high,2,17.16613720778393,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26984,landslide_high,1,12.64829251438221,"Lowland < 1,000 m",Atlantic Forest
+M26984,landslide_high,2,116.5094552795625,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M26984,landslide_high,3,2.770271001428464,"High-altitude ≥ 1,500 m",Atlantic Forest
+M27321,landslide_high,1,0.7274171910328593,"Lowland < 1,000 m",Cerrado
+M27364,landslide_high,1,0.64802500324372,"Lowland < 1,000 m",Cerrado
+M27485,landslide_high,2,25.87621305804415,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M28365,landslide_high,1,2.139554673161765,"Lowland < 1,000 m",Cerrado
+M28365,landslide_high,2,3.371970640146297,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M28388,landslide_high,1,0.1538023798368566,"Lowland < 1,000 m",Cerrado
+M28388,landslide_high,2,0.2553477358857996,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M28401,landslide_high,1,161.2064570558396,"Lowland < 1,000 m",Caatinga
+M28401,landslide_high,2,38.2244221111558,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M28415,landslide_high,1,0.0182172019531249,"Lowland < 1,000 m",Cerrado
+M28415,landslide_high,2,1.143445654086244,"Transitional mid-elevation 1,000–1,500 m",Cerrado
+M28884,landslide_high,1,309.6046025064358,"Lowland < 1,000 m",Atlantic Forest
+M28884,landslide_high,2,0.2025019169921875,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29052,landslide_high,1,2.734225832201676,"Lowland < 1,000 m",Caatinga
+M29052,landslide_high,2,0.5870319512848495,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29059,landslide_high,1,132.1737189552138,"Lowland < 1,000 m",Atlantic Forest
+M29071,landslide_high,1,157.9095089138971,"Lowland < 1,000 m",Atlantic Forest
+M29077,landslide_high,1,92.23060510270878,"Lowland < 1,000 m",Atlantic Forest
+M29156,landslide_high,1,725.6755362160897,"Lowland < 1,000 m",Atlantic Forest
+M29156,landslide_high,2,2.956869477050786,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29159,landslide_high,1,5.368967764223361,"Lowland < 1,000 m",Atlantic Forest
+M29199,landslide_high,1,47.41658019731293,"Lowland < 1,000 m",Atlantic Forest
+M29199,landslide_high,2,0.2120911352539062,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29239,landslide_high,1,27.44573779056372,"Lowland < 1,000 m",Caatinga
+M29239,landslide_high,2,46.9053378398801,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29239,landslide_high,3,2.058651686764704,"High-altitude ≥ 1,500 m",Caatinga
+M29297,landslide_high,1,88.32159296656211,"Lowland < 1,000 m",Atlantic Forest
+M29339,landslide_high,1,10.30092599000079,"Lowland < 1,000 m",Atlantic Forest
+M29395,landslide_high,1,1.626290360462622,"Lowland < 1,000 m",Atlantic Forest
+M29415,landslide_high,1,47.69155303320484,"Lowland < 1,000 m",Caatinga
+M29417,landslide_high,1,10.34301108295233,"Lowland < 1,000 m",Atlantic Forest
+M29420,landslide_high,1,25.76012678677212,"Lowland < 1,000 m",Atlantic Forest
+M29424,landslide_high,1,19.52982719583328,"Lowland < 1,000 m",Atlantic Forest
+M29455,landslide_high,1,417.2713369931912,"Lowland < 1,000 m",Atlantic Forest
+M29467,landslide_high,1,11.15656063886145,"Lowland < 1,000 m",Atlantic Forest
+M29477,landslide_high,1,52.03865094753904,"Lowland < 1,000 m",Atlantic Forest
+M29487,landslide_high,1,23.64315707032977,"Lowland < 1,000 m",Atlantic Forest
+M29875,landslide_high,1,159.1093254048683,"Lowland < 1,000 m",Atlantic Forest
+M29917,landslide_high,1,90.58104360717282,"Lowland < 1,000 m",Atlantic Forest
+M29917,landslide_high,2,1.755418576434207,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M29944,landslide_high,1,385.8923881320842,"Lowland < 1,000 m",Caatinga
+M29944,landslide_high,2,0.1043980610351562,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M29950,landslide_high,1,35.91154285519342,"Lowland < 1,000 m",Atlantic Forest
+M30092,landslide_high,1,5.596582449197689,"Lowland < 1,000 m",Caatinga
+M30096,landslide_high,1,0.6150424341911771,"Lowland < 1,000 m",Caatinga
+M30201,landslide_high,1,446.4957087572519,"Lowland < 1,000 m",Atlantic Forest
+M30201,landslide_high,2,3.829947758103553,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M30203,landslide_high,1,89.75408721579724,"Lowland < 1,000 m",Caatinga
+M30203,landslide_high,2,4.600167216871569,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M30234,landslide_high,1,487.3925141425434,"Lowland < 1,000 m",Atlantic Forest
+M30234,landslide_high,2,0.1766461075425092,"Transitional mid-elevation 1,000–1,500 m",Atlantic Forest
+M30277,landslide_high,1,344.9273523744971,"Lowland < 1,000 m",Caatinga
+M30337,landslide_high,1,0.344214063938036,"Lowland < 1,000 m",Caatinga
+M30378,landslide_high,1,3.803328502399277,"Lowland < 1,000 m",Caatinga
+M30379,landslide_high,1,24.60032220690481,"Lowland < 1,000 m",Atlantic Forest
+M30409,landslide_high,1,12.02866686619948,"Lowland < 1,000 m",Atlantic Forest
+M30417,landslide_high,1,68.62210440541178,"Lowland < 1,000 m",Atlantic Forest
+M30419,landslide_high,1,126.4372509436066,"Lowland < 1,000 m",Atlantic Forest
+M30428,landslide_high,1,28.90567252776718,"Lowland < 1,000 m",Atlantic Forest
+M30446,landslide_high,1,14.4129389149224,"Lowland < 1,000 m",Caatinga
+M30464,landslide_high,1,0.8233114961167275,"Lowland < 1,000 m",Caatinga
+M30475,landslide_high,1,4.396860405250451,"Lowland < 1,000 m",Caatinga
+M30481,landslide_high,1,2.302651557291667,"Lowland < 1,000 m",Caatinga
+M30494,landslide_high,1,1.50979193464116,"Lowland < 1,000 m",Caatinga
+M30497,landslide_high,1,1.704745092652802,"Lowland < 1,000 m",Caatinga
+M30498,landslide_high,1,1.690493934629672,"Lowland < 1,000 m",Caatinga
+M30505,landslide_high,1,207.359313822415,"Lowland < 1,000 m",Caatinga
+M30505,landslide_high,2,1.313056822043506,"Transitional mid-elevation 1,000–1,500 m",Caatinga
+M30514,landslide_high,1,0.848042600702743,"Lowland < 1,000 m",Caatinga
+M30529,landslide_high,1,0.7115522513346351,"Lowland < 1,000 m",Caatinga
+M30536,landslide_high,1,17.47994765073528,"Lowland < 1,000 m",Caatinga
+M30539,landslide_high,1,12.15259944292846,"Lowland < 1,000 m",Caatinga
+M30542,landslide_high,1,20.29872152006545,"Lowland < 1,000 m",Caatinga
+M30556,landslide_high,1,0.5428936358417582,"Lowland < 1,000 m",Caatinga
+M30561,landslide_high,1,1.146485712815946,"Lowland < 1,000 m",Caatinga
+M30562,landslide_high,1,0.4435238400716146,"Lowland < 1,000 m",Caatinga
+M30578,landslide_high,1,2.468459474936811,"Lowland < 1,000 m",Caatinga
+M30600,landslide_high,1,36.3277162148779,"Lowland < 1,000 m",Caatinga
+M30622,landslide_high,1,4.444339280451512,"Lowland < 1,000 m",Caatinga
+M30624,landslide_high,1,0.8469482733800551,"Lowland < 1,000 m",Caatinga
+M30629,landslide_high,1,1.155819065230546,"Lowland < 1,000 m",Caatinga
+M30670,landslide_high,1,0.8282634946327357,"Lowland < 1,000 m",Caatinga
+M30696,landslide_high,1,22.99306464821728,"Lowland < 1,000 m",Caatinga
+M30707,landslide_high,1,4.716389124184307,"Lowland < 1,000 m",Caatinga
+M30711,landslide_high,1,1.856421115130974,"Lowland < 1,000 m",Caatinga
+M30717,landslide_high,1,6.752097355648741,"Lowland < 1,000 m",Caatinga
+M30724,landslide_high,1,3.14960884924173,"Lowland < 1,000 m",Caatinga
+M30745,landslide_high,1,39.47044276129746,"Lowland < 1,000 m",Caatinga
+M30794,landslide_high,1,2.343826255386412,"Lowland < 1,000 m",Caatinga
+M30795,landslide_high,1,55.50944413106113,"Lowland < 1,000 m",Caatinga
+M30832,landslide_high,1,32.32699679414434,"Lowland < 1,000 m",Caatinga
+M30861,landslide_high,1,2.389326046574372,"Lowland < 1,000 m",Caatinga
+M30936,landslide_high,1,1.324378896530331,"Lowland < 1,000 m",Caatinga
+M30945,landslide_high,1,0.7161243566904109,"Lowland < 1,000 m",Caatinga
+M30948,landslide_high,1,0.5739855282609527,"Lowland < 1,000 m",Caatinga
+M30965,landslide_high,1,8.132433502830095,"Lowland < 1,000 m",Caatinga
+M30966,landslide_high,1,1.540519441570925,"Lowland < 1,000 m",Caatinga
+M30977,landslide_high,1,3.754007527791816,"Lowland < 1,000 m",Caatinga
+M30989,landslide_high,1,2.69163401234107,"Lowland < 1,000 m",Caatinga
+M30995,landslide_high,1,38.27939461156331,"Lowland < 1,000 m",Caatinga
+M30998,landslide_high,1,22.54747077363474,"Lowland < 1,000 m",Caatinga
+M31028,landslide_high,1,11.85467160707919,"Lowland < 1,000 m",Caatinga
+M31043,landslide_high,1,36.28340071999309,"Lowland < 1,000 m",Caatinga
+M31063,landslide_high,1,1.195007748247931,"Lowland < 1,000 m",Caatinga
+M31148,landslide_high,1,1.395918225114891,"Lowland < 1,000 m",Caatinga
+M31218,landslide_high,1,0.3061802113587623,"Lowland < 1,000 m",Caatinga
+M31326,landslide_high,1,33.099399484574,"Lowland < 1,000 m",Caatinga
+M31460,landslide_high,1,3.218360236354916,"Lowland < 1,000 m",Atlantic Forest
+M31507,landslide_high,1,2.433793187461706,"Lowland < 1,000 m",Caatinga
+M31606,landslide_high,1,85.50816899840589,"Lowland < 1,000 m",Caatinga

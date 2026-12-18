@@ -1,0 +1,16 @@
+﻿biome,altitude_stratum,land_km2,landslide_high,mining_exploit,mining_exploration,mining_requested,mining_exploit_pct_of_land,mining_requested_pct_of_land,mining_exploration_pct_of_land,landslide_high_pct_of_land,mining_titles_pct_of_land,mean_annual_burned_pct_of_land,burned_ever_pct_of_land
+Atlantic Forest,"High-altitude ≥ 1,500 m",3230.656,1987.034,68.656,357.073,29.244,2.125,0.905,11.053,61.506,3.03,0.646,12.796
+Atlantic Forest,"Lowland < 1,000 m",68591.219,38904.692,1389.293,24288.407,4329.664,2.025,6.312,35.41,56.72,8.338,0.272,6.885
+Atlantic Forest,"Transitional mid-elevation 1,000–1,500 m",15345.418,10031.963,259.698,3338.673,600.991,1.692,3.916,21.757,65.374,5.609,0.541,11.324
+Cerrado,"High-altitude ≥ 1,500 m",384.368,119.848,14.451,84.938,3.447,3.76,0.897,22.098,31.181,4.657,16.053,86.431
+Cerrado,"Lowland < 1,000 m",16312.43,4018.979,785.426,8099.76,1076.043,4.815,6.596,49.654,24.638,11.411,1.626,28.474
+Cerrado,"Transitional mid-elevation 1,000–1,500 m",17313.972,3484.742,1519.427,6585.993,1834.477,8.776,10.595,38.039,20.127,19.371,5.58,49.635
+Caatinga,"High-altitude ≥ 1,500 m",198.537,113.87,0.0,170.336,2.415,0.0,1.216,85.795,57.354,1.216,3.819,59.427
+Caatinga,"Lowland < 1,000 m",23415.47,6819.384,394.122,13774.702,526.847,1.683,2.25,58.827,29.123,3.933,0.342,10.151
+Caatinga,"Transitional mid-elevation 1,000–1,500 m",4041.057,1141.768,73.722,2880.031,151.076,1.824,3.739,71.269,28.254,5.563,0.703,19.235
+Amazon,"High-altitude ≥ 1,500 m",330.135,281.34,0.0,0.115,0.0,0.0,0.0,0.035,85.22,0.0,0.095,3.427
+Amazon,"Lowland < 1,000 m",12659.863,6031.658,0.0,2560.057,44.941,0.0,0.355,20.222,47.644,0.355,0.482,7.424
+Amazon,"Transitional mid-elevation 1,000–1,500 m",1499.278,999.148,0.0,103.633,0.131,0.0,0.009,6.912,66.642,0.009,0.147,4.11
+Pantanal,"High-altitude ≥ 1,500 m",0.0,0.0,0.0,0.0,0.0,,,,,,,
+Pantanal,"Lowland < 1,000 m",805.299,267.157,167.744,200.628,45.853,20.83,5.694,24.913,33.175,26.524,5.595,61.133
+Pantanal,"Transitional mid-elevation 1,000–1,500 m",0.454,0.09,0.411,0.0,0.0,,,,,,,
