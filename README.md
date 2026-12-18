@@ -5,7 +5,11 @@ Interactive supplementary material of the article
 > Authors anonymised for review (2026). *Phylogenetic endemism and protection gaps in the tree floras of Brazilian mountains*.
 
 
-Open `index.html` in a browser. The page holds the map of the 255 mountains and 538 sites, the species list of each site, the families, the phylogenetic tree and all supplementary figures and tables.
+## Live version
+
+The navigable supplementary material is available at:
+
+**[https://lucasbarreirageo.github.io/supplementary_appendix1/](https://lucasbarreirageo.github.io/supplementary_appendix1/)**
 
 ## Contents
 
